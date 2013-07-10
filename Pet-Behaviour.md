@@ -18,9 +18,9 @@ A **Fire** effect will play when data is turned on, and a **Rainbow Smoke** effe
 
 ### Ride Mode And Hat Mode
 
-Ride Mode can be activated through the PetMenu or by executing `/pet ride`. This action requires the **echopet.pet.ride** permission. The **Portal** effect indicates a change in the status.
+Ride Mode can be activated through the PetMenu or by executing `/pet ride`. This action requires the 1echopet.pet.ride` permission. The **Portal** effect indicates a change in the status.
 
-Pets can be controlled using the **WASD** and **Space Bar** keys, similar to regular player movement The Ride Speed and Jump Height are configurable.
+Pets can be controlled using the `W``A``S``D` and `Space Bar` keys, similar to regular player movement The Ride Speed and Jump Height are configurable.
 
 Hat Mode can also be activated through the PetMenu (or using `/pet hat`), triggering a **Portal** effect as an indication. When activated, the Pet rides on its owner’s head.
 
