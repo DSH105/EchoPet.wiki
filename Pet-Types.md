@@ -1,3 +1,5 @@
+----
+
 Pet Types available in the EchoPet plugin are as follows. The types are grouped into three tables, according to their natural behaviour in Vanilla Minecraft. This is not applicable to Pets, as all are passive and follow their owner.
 
 Ghast, Snowman and Horse pets are only available in 2.0.4 and after.
