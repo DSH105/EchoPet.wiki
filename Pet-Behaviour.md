@@ -1,3 +1,5 @@
+----
+
 ### Following
 
 The EchoPet plugin utilises a configurable Follow System to navigate each individual Pet towards it’s owner. These features define how the pet behaves:
