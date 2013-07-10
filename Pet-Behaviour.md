@@ -7,6 +7,7 @@ By default the Pet will:
 * Begin to follow at 4 blocks away from its owner
 * Stop navigating towards the owner and remain stationary at 2 blocks away from its owner
 * Teleport at 10 blocks away from its owner
+
 Pets always look at the closest player, which is usually their owner
 All Pets stay on the ground, even if they have the ability to fly
 
