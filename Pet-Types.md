@@ -19,7 +19,7 @@ Ghast, Snowman and Horse pets are only available in 2.0.4 and after.
 
 **Neutral Mobs**
 
-|Pet Type|Available Data Values|
+|Pet Type|   |Available Data Values|
 |:------:|:-:|:-------------------:|
 |Enderman|![Enderman](http://images.wikia.com/minecraft/images/2/2d/EndermanFace.png)|Screaming|
 |IronGolem|![IronGolem](http://images.wikia.com/minecraft/images/1/13/Vg_face.png)||
@@ -29,7 +29,7 @@ Ghast, Snowman and Horse pets are only available in 2.0.4 and after.
 
 **Aggressive Mobs**
 
-|Pet Type|Available Data Values|
+|Pet Type|   |Available Data Values|
 |:------:|:-:|:-------------------:|
 |Blaze|![Blaze](http://images.wikia.com/minecraft/images/3/31/Blaze_Face.png)|Fire|
 |Cave Spider|![CaveSpider](http://images.wikia.com/minecraft/images/6/6b/CaveSpiderFace.png)||
