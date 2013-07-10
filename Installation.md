@@ -1,3 +1,5 @@
+----
+
 Versions of the plugin are only compatible with certain releases of CraftBukkit, as shown in the table below. If EchoPet is not installed with it’s corresponding CraftBukkit release, the Version SafeGuard will activate and prevent the plugin from running.
 
 |EchoPet Version|CraftBukkit Version|
