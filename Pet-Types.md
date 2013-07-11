@@ -15,7 +15,7 @@ Ghast, Snowman and Horse pets are only available in 2.0.4 and after.
 |MushroomCow|![MushroomCow](http://images.wikia.com/minecraft/images/3/32/MooshroomFace.png)|Baby|
 |Ocelot|![Ocelot](http://images.wikia.com/minecraft/images/6/60/OcelotFace.png)|Baby, Black, Red, Siamese, Wild|
 |Pig|![Pig](http://images.wikia.com/minecraft/images/0/03/PigFace.png)|Baby, Saddle|
-|Sheep|![Sheep](http://images.wikia.com/minecraft/images/b/b1/SheepFace.png)|Baby, Sheared, White, Orange, Magenta, Light Blue, Yellow, Lime, Pink, Gray, Silver, Cyan, Purple, Blue, Brown, Green, Red, Black|
+|Sheep|![Sheep](http://images.wikia.com/minecraft/images/b/b1/SheepFace.png)|Baby, Sheared, White, Orange, Magenta, Light Blue, Yellow, Lime, Pink, Gray, Silver, Cyan, Purple, Blue, Brown, Green, Red, Black, Iron, Gold, Diamond|
 |Squid|![Squid](http://images.wikia.com/minecraft/images/1/14/Squidface.png)||
 |Villager|![Villager](http://images.wikia.com/minecraft/images/d/d3/Villagerhead.png)|Baby, Blacksmith, Butcher, Farmer, Librarian, Priest|
 
