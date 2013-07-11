@@ -1,7 +1,5 @@
 ----
 
-All commands require the EchoPet main permission (**echopet.echopet**). This is configurable as of version 2.0.
-
 |Command|Permission|Action|
 |:-----:|:--------:|:----:|
 |/pet help|echopet.pet|View the EchoPet help menu|
