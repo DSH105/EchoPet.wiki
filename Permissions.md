@@ -23,11 +23,11 @@
 
 |Node|Function|
 |:--:|:------:|
-|echopet.pet.*|All permissions under the **/pet** command|
+|echopet.pet.*|All permissions under the `/pet` command|
 |echopet.pet.type.*|All pet type permissions|
 |echopet.pet.data.*|All data type permissions|
-|echopet.pet.default.*|All permissions under **/pet default <...>**|
-|echopet.pet.default.set.type.*|All pet types for **/pet default set <...>**|
+|echopet.pet.default.*|All permissions under `/pet default <...>`|
+|echopet.pet.default.set.type.*|All pet types for `/pet default set <...>`|
 
 ### Full List Of Pet Type Permissions
 
