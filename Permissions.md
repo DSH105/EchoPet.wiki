@@ -1,19 +1,25 @@
 ----
+Key:
+
+* (variable) - Required
+* [variable] - Optional
+
+See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed explanations on each of the commands.
 
 |Command|Permission|Action|
 |:-----:|:--------:|:----:|
 |/pet help|echopet.pet|View the EchoPet help menu|
-|/pet <type>:[data],[data];[name] <mount>:[data];[name]|echopet.pet.type.<pet> & echopet.pet.type.<mount>|Spawn a pet by your side|
+|/pet (type):[data],[data];[name] [mount]:[data];[name]|echopet.pet.type.(pet) & echopet.pet.type.[mount]|Spawn a pet by your side|
 |/pet remove|echopet.pet.remove|Remove your current pet|
 |/pet list|echopet.pet.list|List the pet types|
 |/pet info|echopet.pet.info|Provides info on your current pet|
 |/pet ride|echopet.pet.ride|Ride and control your pet|
 |/pet hat|echopet.pet.hat|Place your pet on your head and wear it like a hat|
-|/pet name <name>|echopet.pet.name|Set the name tag of your current pet.|
-|/pet mount <type>:[data];[name]|echopet.pet.type.<mount>|Changes the mount type of your current pet|
-|/pet name mount <name>|echopet.pet.name|Set the name tag of your pet's mount|
+|/pet name (name)|echopet.pet.name|Set the name tag of your current pet.|
+|/pet mount (type):[data];[name]|echopet.pet.type.(mount)|Changes the mount type of your current pet|
+|/pet name mount (name)|echopet.pet.name|Set the name tag of your pet's mount|
 |/pet mount remove|echopet.pet.remove|Remove your current pet|
-|/pet default set <type>:[data],[data];[name] [mount]:[data],[data];[name]|echopet.pet.default.set.type.<pet> & echopet.pet.default.set.type.<mount>|Set the default pet for when you log in|
+|/pet default set (type):[data],[data];[name] [mount]:[data],[data];[name]|echopet.pet.default.set.type.(pet) & echopet.pet.default.set.type.[mount]|Set the default pet for when you log in|
 |/pet default set current|echopet.pet.default.pet.set.current|Set the default pet to your current pet|
 |/pet default remove|echopet.pet.default.remove|Remove your default pet|
 
