@@ -2,15 +2,14 @@
 
 Key:
 
-* <font color="green">Command</font>
-    * <font color="orange">(variable)</font> - Required
-    * <font color="blue">[variable]</font> - Optional
-    * <font color="red">Permission</font>
-    * <font color="purple">Available Group Nodes</font>
+* <font color="orange">(variable)</font> - Required
+* <font color="green">[variable]</font> - Optional
+* <font color="red">Permission</font>
+* <font color="purple">Available Group Nodes</font>
 
 ***
 
-* /pet <font color="orange">(petType)</font> <font color="blue">[mountType]</font>
+* /pet <font color="orange">(petType)</font> <font color="green">[mountType]</font>
     * Creates a pet with the specified mount
         * Data can be specified after the colon, with each value separated by commas
             * For example:
@@ -34,9 +33,9 @@ Key:
 
 ***
 
-* /pet <font color="orange">name</font> <font color="blue">[new pet name]</font>
+* /pet <font color="orange">name</font> <font color="green">[new pet name]</font>
     * Set the name tag of your pet
-    * <font color="blue">[new pet name]</font>
+    * <font color="green">[new pet name]</font>
         * The new name to be applied to your pet
         * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
         * Can include spaces
@@ -66,9 +65,9 @@ Key:
 
 ***
 
-* /pet <font color="orange">name</font> <font color="orange">mount</font> <font color="blue">[new pet name]</font>
+* /pet <font color="orange">name</font> <font color="orange">mount</font> <font color="green">[new pet name]</font>
     * Set the name tag of your pet's mount
-    * <font color="blue">[new pet name]</font>
+    * <font color="green">[new pet name]</font>
         * The new name to be applied to your pet's mount
         * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
         * Can include spaces
@@ -80,7 +79,7 @@ Key:
 
 ***
 
-* /pet <font color="orange">remove</font> <font color="blue">mount</font>
+* /pet <font color="orange">remove</font> <font color="green">mount</font>
     * Removes your currently active pet
     * Removes your pet's mount if specified in the second argument
     * <font color="red">echopet.pet.remove</font>
@@ -88,7 +87,7 @@ Key:
 
 ***
 
-* /pet <font color="orange">mount</font> <font color="blue">(mountType)</font>
+* /pet <font color="orange">mount</font> <font color="green">(mountType)</font>
     * Changes the mount of your currently active pet
         * Data can be specified after the colon, with each value separated by commas
             * For example:
@@ -136,7 +135,7 @@ Key:
 
 * /pet <font color="orange">default</font> <font color="orange">(parameters)</font>
     * <font color="orange">set</font>
-        * <font color="orange">(petType)</font> <font color="blue">[mountType]</font>
+        * <font color="orange">(petType)</font> <font color="green">[mountType]</font>
             * Sets your Default Pet
                 * Data can be specified after the colon, with each value separated by commas
                     * For example:
