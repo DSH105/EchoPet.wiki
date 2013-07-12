@@ -42,6 +42,24 @@ Key:
 
 ***
 
+* /pet <font color="orange">ride</font>
+    * Ride your Pet
+        * Pets can be controlled using the `W``A``S``D` and `Space Bar` Keys
+        * See the documentation on [Ride Mode And Hat Mode](https://github.com/DSH105/EchoPet/wiki/Pet-Behaviour#ride-mode-and-hat-mode) for more information
+    * <font color="red">echopet.pet.ride</font>
+    * <font color="purple">echopet.pet.*</font>
+
+***
+
+* /pet <font color="orange">hat</font>
+    * Set your Pet as a Hat
+        * Pets appear to ride higher on the Owner's Client to prevent large view obstruction
+        * See the documentation on [Ride Mode And Hat Mode](https://github.com/DSH105/EchoPet/wiki/Pet-Behaviour#ride-mode-and-hat-mode) for more information
+    * <font color="red">echopet.pet.hat</font>
+    * <font color="purple">echopet.pet.*</font>
+
+***
+
 * /pet <font color="orange">name</font> <font color="orange">mount</font> <font color="blue">[new pet name]</font>
     * Set the name tag of your pet's mount
     * <font color="blue">[new pet name]</font>
@@ -104,7 +122,7 @@ Key:
 
 ***
 
-* /pet <font color="orange">default</font> <font color="orange">(parameters)</font> set</font> <font color="blue">(petType)</font> <font color="blue">[mountType]</font>
+* /pet <font color="orange">default</font> <font color="orange">(parameters)</font>
     * <font color="orange">set</font>
         * <font color="orange">(petType)</font> <font color="blue">[mountType]</font>
             * Sets your Default Pet
@@ -126,39 +144,12 @@ Key:
             * <font color="purple">echopet.pet.default.*</font>
             * <font color="purple">echopet.pet.default.set.type.*</font>
         * <font color="orange">current</font>
-
-* /pet <font color="orange">default set</font> <font color="blue">(petType)</font> <font color="blue">[mountType]</font>
-    * Sets your Default Pet
-        * Data can be specified after the colon, with each value separated by commas
-            * For example:
-            > /pet default set sheep:baby,orange
-        * Pet names can be specified after a semi-colon
-            * Names cannot contain spaces, as this will be registered in the second argument (as a mount type)
-            * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
-            * For example:
-            > /pet default set sheep;&6Sheep
-        * Names can be combined with data in the same argument:
-            * For example:
-            > /pet default set sheep;&6Sheep:baby,orange
-            > /pet default sheep:baby,orange;&6Sheep
-    * <font color="red">echopet.pet.default.set.type.(petType)</font>
-    * <font color="red">echopet.pet.default.set.type.[mountType]</font>
-    * <font color="purple">echopet.pet.*</font>
-    * <font color="purple">echopet.pet.default.*</font>
-    * <font color="purple">echopet.pet.default.set.type.*</font>
-
-***
-
-* /pet <font color="orange">default set current</font>
-    * Makes your currently active Pet your Default Pet
-    * <font color="red">echopet.pet.default.set.current</font>
-    * <font color="purple">echopet.pet.*</font>
-    * <font color="purple">echopet.pet.default.*</font>
-
-***
-
-* /pet <font color="orange">default remove</font>
-    * Makes your currently active Pet your Default Pet
-    * <font color="red">echopet.pet.default.set.current</font>
-    * <font color="purple">echopet.pet.*</font>
-    * <font color="purple">echopet.pet.default.*</font>
+            * Makes your currently active Pet your Default Pet
+            * <font color="red">echopet.pet.default.set.current</font>
+            * <font color="purple">echopet.pet.*</font>
+            * <font color="purple">echopet.pet.default.*</font>
+        * <font color="orange">remove</font>
+            * Makes your currently active Pet your Default Pet
+            * <font color="red">echopet.pet.default.remove</font>
+            * <font color="purple">echopet.pet.*</font>
+            * <font color="purple">echopet.pet.default.*</font>
