@@ -34,9 +34,9 @@ Key:
 
 ***
 
-* /pet <font color="orange">name</font> <font color="green">[new pet name]</font>
+* /pet <font color="orange">name</font> <font color="orange">(new pet name)</font>
     * Set the name tag of your pet
-    * <font color="green">[new pet name]</font>
+    * <font color="orange">(new pet name)</font>
         * The new name to be applied to your pet
         * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
         * Can include spaces
@@ -66,9 +66,9 @@ Key:
 
 ***
 
-* /pet <font color="orange">name</font> <font color="orange">mount</font> <font color="green">[new pet name]</font>
+* /pet <font color="orange">name</font> <font color="orange">mount</font> <font color="orange">(new pet name)</font>
     * Set the name tag of your pet's mount
-    * <font color="green">[new pet name]</font>
+    * <font color="orange">(new pet name)</font>
         * The new name to be applied to your pet's mount
         * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
         * Can include spaces
@@ -88,23 +88,24 @@ Key:
 
 ***
 
-* /pet <font color="orange">mount</font> <font color="green">(mountType)</font>
+* /pet <font color="orange">mount</font> <font color="orange">(mountType)</font>
     * Changes the mount of your currently active pet
-        * Data can be specified after the colon, with each value separated by commas
-            * For example:
+        * <font color="orange">(mountType)</font>
+            * Data can be specified after the colon, with each value separated by commas
+                * For example:
 
-                > /pet mount sheep:baby,orange
-        * Pet names can be specified after a semi-colon
-            * Names cannot contain spaces, as this will be registered in the second argument (as a mount type)
-            * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
-            * For example:
+                    > /pet mount sheep:baby,orange
+            * Pet names can be specified after a semi-colon
+                * Names cannot contain spaces, as this will be registered in the second argument (as a mount type)
+                * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
+                * For example:
 
-                > /pet mount sheep;&6Sheep
-        * Names can be combined with data in the same argument:
-            * For example:
+                    > /pet mount sheep;&6Sheep
+            * Names can be combined with data in the same argument:
+                * For example:
 
-                > /pet mount sheep;&6Sheep:baby,orange
-                > /pet mount sheep:baby,orange;&6Sheep
+                    > /pet mount sheep;&6Sheep:baby,orange
+                    > /pet mount sheep:baby,orange;&6Sheep
     * <font color="red">echopet.pet.type.(mountType)</font>
     * <font color="purple">echopet.pet.*</font>
     * <font color="purple">echopet.pet.type.*</font>
@@ -113,9 +114,9 @@ Key:
 
 * /pet <font color="orange">list</font>
     * Lists all available Pet Types and corresponding Data Types
-    * Types that the sender does not have permission for will show in **RED**
-    * Types that the sender has permission for will show in **GREEN**
-    * Data Types are not affected by permissions
+        * Types that the sender does not have permission for will show in **RED**
+        * Types that the sender has permission for will show in **GREEN**
+        * Data Types are not affected by permissions
     * <font color="red">echopet.pet.list</font>
     * <font color="purple">echopet.pet.*</font>
 
