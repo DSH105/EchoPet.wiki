@@ -15,19 +15,19 @@ Key:
         * Data can be specified after the colon, with each value separated by commas
             * For example:
 
-            > /pet sheep:baby,orange
+                > /pet sheep:baby,orange
         * Mounts are optional and will not be spawned if a type is not defined
         * Pet names can be specified after a semi-colon
             * Names cannot contain spaces, as this will be registered in the second argument (as a mount type)
             * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
             * For example:
 
-            > /pet sheep;&6Sheep
+                > /pet sheep;&6Sheep
         * Names can be combined with data in the same argument:
             * For example:
 
-            > /pet sheep;&6Sheep:baby,orange
-            > /pet sheep:baby,orange;&6Sheep
+                > /pet sheep;&6Sheep:baby,orange
+                > /pet sheep:baby,orange;&6Sheep
     * <font color="red">echopet.pet.type.(petType)</font> AND <font color="red">echopet.pet.type.[mountType]</font>
     * <font color="purple">echopet.pet.*</font>
     * <font color="purple">echopet.pet.type.*</font>
@@ -40,6 +40,9 @@ Key:
         * The new name to be applied to your pet
         * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
         * Can include spaces
+        * For example:
+
+            > /pet name &eDSH105's Pet
     * <font color="red">echopet.pet.name</font>
     * <font color="purple">echopet.pet.*</font>
 
@@ -69,6 +72,9 @@ Key:
         * The new name to be applied to your pet's mount
         * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
         * Can include spaces
+        * For example:
+
+            > /pet name &eDSH105's Pet
     * <font color="red">echopet.pet.name</font>
     * <font color="purple">echopet.pet.*</font>
 
@@ -86,16 +92,19 @@ Key:
     * Changes the mount of your currently active pet
         * Data can be specified after the colon, with each value separated by commas
             * For example:
-            > /pet mount sheep:baby,orange
+
+                > /pet mount sheep:baby,orange
         * Pet names can be specified after a semi-colon
             * Names cannot contain spaces, as this will be registered in the second argument (as a mount type)
             * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
             * For example:
-            > /pet mount sheep;&6Sheep
+
+                > /pet mount sheep;&6Sheep
         * Names can be combined with data in the same argument:
             * For example:
-            > /pet mount sheep;&6Sheep:baby,orange
-            > /pet mount sheep:baby,orange;&6Sheep
+
+                > /pet mount sheep;&6Sheep:baby,orange
+                > /pet mount sheep:baby,orange;&6Sheep
     * <font color="red">echopet.pet.type.(mountType)</font>
     * <font color="purple">echopet.pet.*</font>
     * <font color="purple">echopet.pet.type.*</font>
@@ -131,16 +140,19 @@ Key:
             * Sets your Default Pet
                 * Data can be specified after the colon, with each value separated by commas
                     * For example:
-                    > /pet default set sheep:baby,orange
+
+                        > /pet default set sheep:baby,orange
                 * Pet names can be specified after a semi-colon
                     * Names cannot contain spaces, as this will be registered in the second argument (as a mount type)
                     * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
                     * For example:
-                    > /pet default set sheep;&6Sheep
+
+                        > /pet default set sheep;&6Sheep
                 * Names can be combined with data in the same argument:
                     * For example:
-                    > /pet default set sheep;&6Sheep:baby,orange
-                    > /pet default sheep:baby,orange;&6Sheep
+
+                        > /pet default set sheep;&6Sheep:baby,orange
+                        > /pet default sheep:baby,orange;&6Sheep
             * <font color="red">echopet.pet.default.set.type.(petType)</font>
             * <font color="red">echopet.pet.default.set.type.[mountType]</font>
             * <font color="purple">echopet.pet.*</font>
