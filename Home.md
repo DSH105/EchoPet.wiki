@@ -14,5 +14,5 @@
 
 <center>![Break](http://dev.bukkit.org/media/images/59/204/Line_Break_PNG.png)</center>
 
-[![BukkitDev](http://dev.bukkit.org/media/images/59/381/BukkitDev_PNG.png)](http://dev.bukkit.org/bukkit-plugins/echopet)
-[![MCStats](http://dev.bukkit.org/media/images/59/380/MCStats_PNG.png)](http://mcstats.org/plugin/echopet)
+<center>[![BukkitDev](http://dev.bukkit.org/media/images/59/381/BukkitDev_PNG.png)](http://dev.bukkit.org/bukkit-plugins/echopet)
+[![MCStats](http://dev.bukkit.org/media/images/59/380/MCStats_PNG.png)](http://mcstats.org/plugin/echopet)</center>
