@@ -67,10 +67,12 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |Wolf|![Wolf](http://images.wikia.com/minecraft/images/5/53/BetterWolfFace.png)|echopet.pet.type.wolf|
 |Zombie|![Zombie](http://images.wikia.com/minecraft/images/b/b2/ZombieFace.png)|echopet.pet.type.zombie|
 
+## Data Type Permissions
+
 Data Type Permissions are in the following format:
 > `echopet.pet.data.<datatype>`
 
 For example, in order to use the **Power** Data Type for Creepers, the player will need:
 > `echopet.pet.data.power`
 
-Note that this does not account for the `echopet.pet.creeper` permission.
+Note that this does not account for the `echopet.pet.type.creeper` permission.
