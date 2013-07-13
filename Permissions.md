@@ -39,33 +39,33 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 
 |Pet Type|Image|Permission|
 |:------:|:---:|:--------:|
-|Bat|![Bat](http://images.wikia.com/minecraft/images/2/2d/BatFace.png)|echopet.pet.bat|
-|Blaze|![Blaze](http://images.wikia.com/minecraft/images/3/31/Blaze_Face.png)|echopet.pet.blaze|
-|Cave Spider|![CaveSpider](http://images.wikia.com/minecraft/images/6/6b/CaveSpiderFace.png)|echopet.pet.cavespider|
-|Chicken|![Chicken](http://images.wikia.com/minecraft/images/5/53/ChickenFace.png)|echopet.pet.chicken|
-|Cow|![Cow](http://images.wikia.com/minecraft/images/9/93/CowFace.png)|echopet.pet.cow|
-|Creeper|![Creeper](http://images.wikia.com/minecraft/images/5/5e/CreeperFace.png)|echopet.pet.creeper|
-|Enderman|![Enderman](http://images.wikia.com/minecraft/images/2/2d/EndermanFace.png)|echopet.pet.enderman|
-|Ghast|![Ghast](http://images.wikia.com/minecraft/images/7/70/GhastFace.png)|echopet.pet.ghast|
-|Horse||echopet.pet.horse|
-|IronGolem|![IronGolem](http://images.wikia.com/minecraft/images/1/13/Vg_face.png)|echopet.pet.irongolem|
-|MagmaCube|![MagmaCube](http://images.wikia.com/minecraft/images/0/09/Magma_Cube_Face.png)|echopet.pet.magmacube|
-|MushroomCow|![MushroomCow](http://images.wikia.com/minecraft/images/3/32/MooshroomFace.png)|echopet.pet.mushroomcow|
-|Ocelot|![Ocelot](http://images.wikia.com/minecraft/images/6/60/OcelotFace.png)|echopet.pet.ocelot|
-|Pig|![Pig](http://images.wikia.com/minecraft/images/0/03/PigFace.png)|echopet.pet.pig|
-|PigZombie|![PigZombie](http://images.wikia.com/minecraft/images/d/d1/ZombiePigmanFace.png)|echopet.pet.pigzombie|
-|Sheep|![Sheep](http://images.wikia.com/minecraft/images/b/b1/SheepFace.png)|echopet.pet.sheep|
-|Silverfish|![Silverfish](http://images.wikia.com/minecraft/images/4/41/SilverfishFace.png)|echopet.pet.silverfish|
-|Skeleton|![Skeleton](http://images.wikia.com/minecraft/images/d/dc/SkeletonFace.png)|echopet.pet.skeleton|
-|Slime|![Slime](http://images.wikia.com/minecraft/images/c/ca/SlimeFace.png)|echopet.pet.slime|
-|Snowman|![Snowman](http://images.wikia.com/minecraft/images/5/59/Snowgolemhead.png)|echopet.pet.snowman|
-|Spider|![Spider](http://images.wikia.com/minecraft/images/0/05/SpiderFace.png)|echopet.pet.spider|
-|Squid|![Squid](http://images.wikia.com/minecraft/images/1/14/Squidface.png)|echopet.pet.squid|
-|Villager|![Villager](http://images.wikia.com/minecraft/images/d/d3/Villagerhead.png)|echopet.pet.villager|
-|Witch|![Witch](http://images.wikia.com/minecraft/images/3/36/50px-WitchFace.png)|echopet.pet.witch|
-|Wither|![Wither](http://images.wikia.com/minecraft/images/7/77/Wither_face.png)|echopet.pet.wither|
-|Wolf|![Wolf](http://images.wikia.com/minecraft/images/5/53/BetterWolfFace.png)|echopet.pet.wolf|
-|Zombie|![Zombie](http://images.wikia.com/minecraft/images/b/b2/ZombieFace.png)|echopet.pet.zombie|
+|Bat|![Bat](http://images.wikia.com/minecraft/images/2/2d/BatFace.png)|echopet.pet.type.bat|
+|Blaze|![Blaze](http://images.wikia.com/minecraft/images/3/31/Blaze_Face.png)|echopet.pet.type.blaze|
+|Cave Spider|![CaveSpider](http://images.wikia.com/minecraft/images/6/6b/CaveSpiderFace.png)|echopet.pet.type.cavespider|
+|Chicken|![Chicken](http://images.wikia.com/minecraft/images/5/53/ChickenFace.png)|echopet.pet.type.chicken|
+|Cow|![Cow](http://images.wikia.com/minecraft/images/9/93/CowFace.png)|echopet.pet.type.cow|
+|Creeper|![Creeper](http://images.wikia.com/minecraft/images/5/5e/CreeperFace.png)|echopet.pet.type.creeper|
+|Enderman|![Enderman](http://images.wikia.com/minecraft/images/2/2d/EndermanFace.png)|echopet.pet.type.enderman|
+|Ghast|![Ghast](http://images.wikia.com/minecraft/images/7/70/GhastFace.png)|echopet.pet.type.ghast|
+|Horse||echopet.pet.type.horse|
+|IronGolem|![IronGolem](http://images.wikia.com/minecraft/images/1/13/Vg_face.png)|echopet.pet.type.irongolem|
+|MagmaCube|![MagmaCube](http://images.wikia.com/minecraft/images/0/09/Magma_Cube_Face.png)|echopet.pet.type.magmacube|
+|MushroomCow|![MushroomCow](http://images.wikia.com/minecraft/images/3/32/MooshroomFace.png)|echopet.pet.type.mushroomcow|
+|Ocelot|![Ocelot](http://images.wikia.com/minecraft/images/6/60/OcelotFace.png)|echopet.pet.type.ocelot|
+|Pig|![Pig](http://images.wikia.com/minecraft/images/0/03/PigFace.png)|echopet.pet.type.pig|
+|PigZombie|![PigZombie](http://images.wikia.com/minecraft/images/d/d1/ZombiePigmanFace.png)|echopet.pet.type.pigzombie|
+|Sheep|![Sheep](http://images.wikia.com/minecraft/images/b/b1/SheepFace.png)|echopet.pet.type.sheep|
+|Silverfish|![Silverfish](http://images.wikia.com/minecraft/images/4/41/SilverfishFace.png)|echopet.pet.type.silverfish|
+|Skeleton|![Skeleton](http://images.wikia.com/minecraft/images/d/dc/SkeletonFace.png)|echopet.pet.type.skeleton|
+|Slime|![Slime](http://images.wikia.com/minecraft/images/c/ca/SlimeFace.png)|echopet.pet.type.slime|
+|Snowman|![Snowman](http://images.wikia.com/minecraft/images/5/59/Snowgolemhead.png)|echopet.pet.type.snowman|
+|Spider|![Spider](http://images.wikia.com/minecraft/images/0/05/SpiderFace.png)|echopet.pet.type.spider|
+|Squid|![Squid](http://images.wikia.com/minecraft/images/1/14/Squidface.png)|echopet.pet.type.squid|
+|Villager|![Villager](http://images.wikia.com/minecraft/images/d/d3/Villagerhead.png)|echopet.pet.type.villager|
+|Witch|![Witch](http://images.wikia.com/minecraft/images/3/36/50px-WitchFace.png)|echopet.pet.type.witch|
+|Wither|![Wither](http://images.wikia.com/minecraft/images/7/77/Wither_face.png)|echopet.pet.type.wither|
+|Wolf|![Wolf](http://images.wikia.com/minecraft/images/5/53/BetterWolfFace.png)|echopet.pet.type.wolf|
+|Zombie|![Zombie](http://images.wikia.com/minecraft/images/b/b2/ZombieFace.png)|echopet.pet.type.zombie|
 
 Data Type Permissions are in the following format:
 > `echopet.pet.data.<datatype>`
