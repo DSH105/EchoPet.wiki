@@ -1,5 +1,13 @@
 ----
 
+## EchoPet 2
+
+|Video|Author|BukkitDev Profile|
+|:---:|:----:|:---------------:|
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=qTJSf3OenGk" target="_blank"><img src="http://img.youtube.com/vi/qTJSf3OenGk/0.jpg" alt="Minecraft MiniPets EchoPet" width="480" height="360" border="10" /></a>|[HashtagLag](http://www.youtube.com/user/HashtagLag)|[beyonddead](http://dev.bukkit.org/profiles/beyonddead/)
+
+## EchoPet v1.5 And Before
+
 |Video|Author|BukkitDev Profile|
 |:---:|:----:|:---------------:|
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=a0EFxEvUHGw" target="_blank"><img src="http://img.youtube.com/vi/a0EFxEvUHGw/0.jpg" alt="Minecraft MiniPets EchoPet" width="480" height="360" border="10" /></a>|[tartarusrealm](http://www.youtube.com/user/tartarusrealm)|[noxturno](http://dev.bukkit.org/profiles/noxturno/)
