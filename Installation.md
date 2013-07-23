@@ -9,5 +9,5 @@ Versions of the plugin are only compatible with certain releases of CraftBukkit,
 After downloading the correct version, drop the Jar File into the **plugins** folder of your server and start the server. **Three** files will generate in **/plugins/EchoPet**: `config.yml`, `language.yml` and `pets.yml`. The first two are configuration files for the plugin and the third is a storage file for the Pets.
 
 For information on how to configure these visit these pages for:
-* Main Configuration File (`config.yml`)
+* [Main Configuration File (`config.yml`)](https://github.com/DSH105/EchoPet/wiki/Config.yml)
 * Language File (`language.yml`)
