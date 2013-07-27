@@ -1,7 +1,7 @@
 ----
 Key:
 
-* (variable) - Required
+* (variable) - Optional
 * [variable] - Optional
 
 See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed explanations on each of the commands.
