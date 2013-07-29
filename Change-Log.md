@@ -1,3 +1,34 @@
+## 2.0.6
+**We still build for CraftBukkit 1.6.2-R0.1 :)**
+- Add an official EchoPet Developer API (documentation will be available soon on the Wiki)
+- Added an API implementation for Pet Attacking - Feature WIP (Will be possible in the default plugin soon; for now reserved for Developer usage)
+- Implement complete MySQL support
+- Added Saddles as a Data Type for Horses
+- Fixed invisible Horses when armour is applied to Skeleton and Zombie Horses
+- Fixed duplication of boots in the PetMenu (Fixes #3)
+- Fixed sending a false message about mounts disabled
+- Adding Pet mounts removes the current one (Fixes #8)
+- Fix certain issues with mounts
+- Safeguard Version Check is now a first priority on startup
+- Fixed ConcurrentModificationException in PetMenu
+- Rework PetData permissions
+- Added PetAdmin Commands and new help messages to LANG.YML
+- Fixed certain config options resetting themselves
+- PetData is now in alphabetical order
+- Improve loading of pets
+- Black horse type is no longer called "White" (PetMenu)
+- Only send PetMenu open message on open
+- Reorganise the Horse PetMenu
+- Fix ArrayIndexOutOfBoundsException in PetMenu
+- Fix PetInfo throwing ArrayIndexOutOfBoundsException
+- Pets now auto-jump over blocks when riding
+- Added some cool particle effects
+- Added baby Horse pets
+- Added red sheep and wolves
+- Properly disable Pets (Fixes #20)
+- Only send data force message once, in the correct language (Fixes #21)
+- Add a delay to teleportation (Addresses #22)
+
 ## 2.0.5:
 - Compiled for 1.6.1-R0.1
 - Rewrote and improved the EchoPet base system
