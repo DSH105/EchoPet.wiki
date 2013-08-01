@@ -56,6 +56,8 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 
 ----
 
+|Node|Function|
+|:--:|:------:|
 |echopet.petadmin.*|All permissions under the `/petadmin` command|
 |echopet.petadmin.type.*|All pet type permissions for PetAdmin commands|
 |echopet.petadmin.data.*|All data type permissions for PetAdmin commands|
