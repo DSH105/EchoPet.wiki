@@ -53,6 +53,9 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |echopet.pet.data.*|All data type permissions|
 |echopet.pet.default.*|All permissions under `/pet default <...>`|
 |echopet.pet.default.set.type.*|All pet types for `/pet default set <...>`|
+
+----
+
 |echopet.petadmin.*|All permissions under the `/petadmin` command|
 |echopet.petadmin.type.*|All pet type permissions for PetAdmin commands|
 |echopet.petadmin.data.*|All data type permissions for PetAdmin commands|
