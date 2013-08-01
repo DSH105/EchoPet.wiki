@@ -25,6 +25,25 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 
 ----
 
+|Command|Permission|Action|
+|:-----:|:--------:|:----:|
+|/petadmin help|echopet.petadmin.help|View the PetAdmin Help Menu|
+|/petadmin (player) (type):[data];[name] [mount]:[data];[name]|echopet.petadmin.type.(type) & echopet.petadmin.type.[mount]|Spawn a pet by a player's side|
+|/petadmin remove (player)|echopet.petadmin.remove|Remove a player's pet|
+|/petadmin list|echopet.petadmin.list|List the pet types|
+|/petadmin info (player)|echopet.petadmin.info|Provides info on a player's current pet|
+|/petadmin ride (player)|echopet.petadmin.ride|Force a player to ride their pet|
+|/petadmin hat (player)|echopet.petadmin.hat|Force a player to wear their pet on their head|
+|/petadmin name (player) (name)|echopet.petadmin.name|Set the name tag of a player's pet|
+|/petadmin mount (player) (type):[data];[name]|echopet.petadmin.type.(mount)|Changes the mount type of a player's current pet|
+|/petadmin name (player) mount (name)|echopet.petadmin.name|Set the name tag of a player's pet's mount|
+|/petadmin mount (player) remove|echopet.petadmin.remove|Remove a player's current pet|
+|/petadmin default (player) set (type):[data],[data];[name] [mount]:[data],[data];[name]|echopet.petadmin.default.set.type.(pet) & echopet.petadmin.default.set.type.[mount]|Set the default pet for when a certain player logs in|
+|/petadmin default (player) set current|echopet.petadmin.default.pet.set.current|Set the default pet of a player to their current pet|
+|/petadmin default (player) remove|echopet.petadmin.default.remove|Remove a player's default pet|
+
+----
+
 ### Group Nodes
 
 |Node|Function|
@@ -34,6 +53,11 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |echopet.pet.data.*|All data type permissions|
 |echopet.pet.default.*|All permissions under `/pet default <...>`|
 |echopet.pet.default.set.type.*|All pet types for `/pet default set <...>`|
+|echopet.petadmin.*|All permissions under the `/petadmin` command|
+|echopet.petadmin.type.*|All pet type permissions for PetAdmin commands|
+|echopet.petadmin.data.*|All data type permissions for PetAdmin commands|
+|echopet.petadmin.default.*|All permissions under `/petadmin default <...>`|
+|echopet.petadmin.default.set.type.*|All pet types for `/petadmin default set <...>`|
 
 ### Full List Of Pet Type Permissions
 
