@@ -54,7 +54,7 @@ Referenced Classes:
 ## Custom Events
 
 |Event Name|Function|
-|:--------:|
+|:--------:|:------:|
 |PetAttackEvent|Called when a Pet attempts to damage a target. Cancelling this event will not cancel the animation, only the damage dealt.|
 |PetDamageEvent|Called when a Pet is damaged.|
 |PetInteractEvent|Called when a Player interacts (right or left click) with a Pet.|
