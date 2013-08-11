@@ -6,6 +6,9 @@
 |:------:|:---:|:----:|:---------------:|
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=qTJSf3OenGk" target="_blank"><img src="http://img.youtube.com/vi/qTJSf3OenGk/0.jpg" alt="Minecraft MiniPets EchoPet" width="480" height="360" border="10" /></a>|[HashtagLag](http://www.youtube.com/user/HashtagLag)|[beyonddead](http://dev.bukkit.org/profiles/beyonddead/)
 |Portuguese|<a href="http://www.youtube.com/watch?feature=player_embedded&v=Ekdbae27YZ4" target="_blank"><img src="http://img.youtube.com/vi/Ekdbae27YZ4/0.jpg" alt="[Tutorial] EchoPet - Pets e Baby Pets Minecraft" width="480" height="360" border="10" /></a>|[AbsintoJ](http://www.youtube.com/user/AbsintoJ/)|[absintoj](http://dev.bukkit.org/profiles/absintoj/)
+|Portuguese|<a href="http://www.youtube.com/watch?feature=player_embedded&v=MIosmGP4Gu0" target="_blank"><img src="http://img.youtube.com/vi/MIosmGP4Gu0/0.jpg" alt="Minecraft - Echopet Tutorial" width="480" height="360" border="10" /></a>|[DeeTasticGaming](http://www.youtube.com/user/DeeTasticGaming/)|-
+
+MIosmGP4Gu0
 
 ## EchoPet v1.5 And Before
 
