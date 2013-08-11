@@ -78,7 +78,7 @@ Each Pet has multiple configurable options specific to each type. There are thre
             fire: false
     ````
 * Any values under `pet.<type>.force`, define whether the server forces certain Pet Data types.
-    * For example, the following configuration would force all Sheep Pets to be Blue and Babies. The Black colour would be optional
+    * For example, the following configuration would force all Sheep Pets to be Blue and Babies. The Black colour would be optional, but not seen as it would be overridden by the Blue colour
 
     ````
     sheep:
