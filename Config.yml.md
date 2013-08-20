@@ -33,8 +33,6 @@ The following table can be used as a guide to configuring the config.yml, genera
 |multiworldSaveLoadOverride|true|When true, if *autoLoadSavedPets* is set to false, Pets will still be loaded when players switch worlds
 |autoLoadSavedPets|true|Boolean value. *True*: Pets saved by AutoSave are automatically loaded when the owner logs in.|
 |autoLoadDefaultPets|true|Loading of set default pets can be globally disabled.|
-|rideSpeed|0.35|The speed at which the pet travels when ridden by its owner.|
-|rideJump|0.5|Height that a Pet can jump.|
 |sendForceMessage|true|If a data value is forced by configuration (see below), a message will be sent to the player notifying them of forced data.|
 
 ----
@@ -65,6 +63,14 @@ Each Pet has multiple configurable options specific to each type. There are thre
 
 * Attack Damage (`pets.<type>.attackDamage`)
     * The amount of damage each Pet does when attacking a target.
+* Health (`pets.<type>.health`)
+    * The amount of damage each Pet can take before dying.
+* Speed Whilst Ridden (`pets.<type>.rideSpeed`)
+    * The speed at which a Pet travels when ridden by its owner.
+* Jump Height Whilst Ridden (`pets.<type>.rideJump`)
+    * The height a Pet can jump when ridden by its owner
+* Ability To Fly (`pets.<type>.canRideFly`)
+    * Defines if the Pet has the ability to fly when ridden by its owner.
 
 #### Other Values
 
