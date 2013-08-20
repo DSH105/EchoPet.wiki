@@ -2,11 +2,11 @@
 
 Versions of the plugin are only compatible with certain releases of CraftBukkit, as shown in the table below. If EchoPet is not installed with it’s corresponding CraftBukkit release, the Version SafeGuard will activate and prevent the plugin from running.
 
-|EchoPet Version|CraftBukkit Version|Release Date|
-|:-------------:|:-----------------:|:----------:|
-|[2.0.5](http://dev.bukkit.org/bukkit-plugins/echopet/files/14-echo-pet-v2-0-5/)|[1.6.2-R0.1](http://dl.bukkit.org/downloads/craftbukkit/view/02253_1.6.2-R0.1/)|July 12, 2013|
-|[2.0.6](http://dev.bukkit.org/bukkit-plugins/echopet/files/15-echo-pet-v2-0-6/)|[1.6.2-R0.1](http://dl.bukkit.org/downloads/craftbukkit/view/02253_1.6.2-R0.1/)|July 29, 2013|
-|[2.0.7](http://dev.bukkit.org/bukkit-plugins/echopet/files/16-echo-pet-v2-0-7/)|[1.6.2-R0.2](http://dl.bukkit.org/downloads/craftbukkit/view/02284_1.6.2-R0.2/)|August 11, 2013|
+|EchoPet Version|CraftBukkit Version|Release Date|Development Build Number|
+|:-------------:|:-----------------:|:----------:|:----------------------:|
+|[2.0.5](http://dev.bukkit.org/bukkit-plugins/echopet/files/14-echo-pet-v2-0-5/)|[1.6.2-R0.1](http://dl.bukkit.org/downloads/craftbukkit/view/02253_1.6.2-R0.1/)|July 12, 2013|---|
+|[2.0.6](http://dev.bukkit.org/bukkit-plugins/echopet/files/15-echo-pet-v2-0-6/)|[1.6.2-R0.1](http://dl.bukkit.org/downloads/craftbukkit/view/02253_1.6.2-R0.1/)|July 29, 2013|[28](http://echopet.hawkfalcon.com/job/EchoPet/28/)|
+|[2.0.7](http://dev.bukkit.org/bukkit-plugins/echopet/files/16-echo-pet-v2-0-7/)|[1.6.2-R0.2](http://dl.bukkit.org/downloads/craftbukkit/view/02284_1.6.2-R0.2/)|August 11, 2013|[40](http://echopet.hawkfalcon.com/job/EchoPet/40/)|
 
 After downloading the correct version, drop the Jar File into the **plugins** folder of your server and start the server. **Three** files will generate in **/plugins/EchoPet**: `config.yml`, `language.yml` and `pets.yml`. The first two are configuration files for the plugin and the third is a storage file for the Pets.
 
