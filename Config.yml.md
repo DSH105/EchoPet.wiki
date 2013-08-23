@@ -30,8 +30,9 @@ The following table can be used as a guide to configuring the config.yml, genera
 |attack.canAttackPlayers|false|Whether Pets are allowed to attack players|
 |attack.lockRange|10|Distance away a target can be before a Pet locks on.|
 |attack.ticksBetweenAttacks|20|Time in ticks between each attack.|
-|multiworldSaveLoadOverride|true|When true, if *autoLoadSavedPets* is set to false, Pets will still be loaded when players switch worlds
 |autoLoadSavedPets|true|Boolean value. *True*: Pets saved by AutoSave are automatically loaded when the owner logs in.|
+|multiworldSaveLoadOverride|true|When true, if *autoLoadSavedPets* is set to false, Pets will still be loaded when players switch worlds
+|sendPetLoadMessage|true|If *autoLoadSavedPets* is true, send a message that a Pet was loaded|
 |autoLoadDefaultPets|true|Loading of set default pets can be globally disabled.|
 |sendForceMessage|true|If a data value is forced by configuration (see below), a message will be sent to the player notifying them of forced data.|
 
