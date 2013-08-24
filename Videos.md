@@ -5,7 +5,7 @@
 |Language|Video|Author|BukkitDev Profile|
 |:------:|:---:|:----:|:---------------:|
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=qTJSf3OenGk" target="_blank"><img src="http://img.youtube.com/vi/qTJSf3OenGk/0.jpg" alt="Minecraft MiniPets EchoPet" width="480" height="360" border="10" /></a>|[HashtagLag](http://www.youtube.com/user/HashtagLag)|[beyonddead](http://dev.bukkit.org/profiles/beyonddead/)
-English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=WUq0GacznRY" target="_blank"><img src="http://img.youtube.com/vi/WUq0GacznRY/0.jpg" alt="MineCraft - EchoPet | MAKE ANY MOB YOUR PET!" width="480" height="360" border="10" /></a>|[MineCraftMilk](http://www.youtube.com/user/MineCraftMilk)|[minecraftmilk](http://dev.bukkit.org/profiles/minecraftmilk/)
+English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=WUq0GacznRY" target="_blank"><img src="http://img.youtube.com/vi/WUq0GacznRY/0.jpg" alt="MineCraft - EchoPets - MAKE ANY MOB YOUR PET!" width="480" height="360" border="10" /></a>|[MineCraftMilk](http://www.youtube.com/user/MineCraftMilk)|[minecraftmilk](http://dev.bukkit.org/profiles/minecraftmilk/)
 |Portuguese|<a href="http://www.youtube.com/watch?feature=player_embedded&v=Ekdbae27YZ4" target="_blank"><img src="http://img.youtube.com/vi/Ekdbae27YZ4/0.jpg" alt="[Tutorial] EchoPet - Pets e Baby Pets Minecraft" width="480" height="360" border="10" /></a>|[AbsintoJ](http://www.youtube.com/user/AbsintoJ/)|[absintoj](http://dev.bukkit.org/profiles/absintoj/)
 
 MIosmGP4Gu0
