@@ -67,4 +67,70 @@ Referenced Classes:
 
 ## Extending PetGoal
 
-*TODO*
+Custom AI Goals can be created and applied to Pets through the Developer API. For this tutorial, a simple goal (floating in water) is used.
+
+First, create a class that extends [PetGoal](https://github.com/DSH105/EchoPet/blob/master/src/main/java/com/github/dsh105/echopet/entity/pathfinder/PetGoal.java).
+
+```java
+import com.github.dsh105.echopet.entity.pathfinder.PetGoal;
+
+public class PetGoalFloat extends PetGoal {
+    private EntityPet pet;
+
+    public PetGoalFloat(EntityPet pet) {
+        this.pet = pet;
+    }
+}
+
+```
+
+There are five important methods that can be accessed inside this class now:
+* shouldStart() - Called to check whether the method should start. Use this to return true if it is to start, false if not.
+* shouldFinish() - Called to check whether the method should finish running. Use this to return true if it is to finish, false if not.
+* start() - Called when the Goal starts executing.
+* finish() - Called when the Goal finished executing.
+* tick() - Called every tick if the Goal has started.
+
+In this example, it checks if the Pet is currently in water, and keeps it floating if it is.
+
+```java
+@Override
+public boolean shouldStart() {
+    return pet.world.getMaterial((int) pet.locX, (int) pet.locY, (int) pet.locZ).isLiquid();
+}
+
+@Override
+public boolean tick() {
+    if (pet.aC().nextFloat() < 0.8F) {
+        this.pet.getControllerJump().a();
+    }
+}
+
+```
+
+The final class looks like this:
+
+```java
+import com.github.dsh105.echopet.entity.pathfinder.PetGoal;
+
+public class PetGoalFloat extends PetGoal {
+    private EntityPet pet;
+
+    public PetGoalFloat(EntityPet pet) {
+        this.pet = pet;
+    }
+
+    @Override
+    public boolean shouldStart() {
+        return pet.world.getMaterial((int) pet.locX, (int) pet.locY, (int) pet.locZ).isLiquid();
+    }
+
+    @Override
+    public boolean tick() {
+        if (pet.aC().nextFloat() < 0.8F) {
+            this.pet.getControllerJump().a();
+        }
+    }
+}
+
+```
