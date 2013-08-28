@@ -13,8 +13,8 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/pet remove|echopet.pet.remove|Remove your current pet|
 |/pet list|echopet.pet.list|List the pet types|
 |/pet info|echopet.pet.info|Provides info on your current pet|
-|/pet ride|echopet.pet.ride|Ride and control your pet|
-|/pet hat|echopet.pet.hat|Place your pet on your head and wear it like a hat|
+|/pet ride|echopet.pet.ride.(pet)|Ride and control your pet|
+|/pet hat|echopet.pet.hat.(pet)|Place your pet on your head and wear it like a hat|
 |/pet name (name)|echopet.pet.name|Set the name tag of your current pet.|
 |/pet mount (type):[data];[name]|echopet.pet.type.(mount)|Changes the mount type of your current pet|
 |/pet name mount (name)|echopet.pet.name|Set the name tag of your pet's mount|
@@ -32,8 +32,8 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/petadmin remove (player)|echopet.petadmin.remove|Remove a player's pet|
 |/petadmin list|echopet.petadmin.list|List the pet types|
 |/petadmin info (player)|echopet.petadmin.info|Provides info on a player's current pet|
-|/petadmin ride (player)|echopet.petadmin.ride|Force a player to ride their pet|
-|/petadmin hat (player)|echopet.petadmin.hat|Force a player to wear their pet on their head|
+|/petadmin ride (player)|echopet.petadmin.ride.(pet)|Force a player to ride their pet|
+|/petadmin hat (player)|echopet.petadmin.hat.(pet)|Force a player to wear their pet on their head|
 |/petadmin name (player) (name)|echopet.petadmin.name|Set the name tag of a player's pet|
 |/petadmin mount (player) (type):[data];[name]|echopet.petadmin.type.(mount)|Changes the mount type of a player's current pet|
 |/petadmin name (player) mount (name)|echopet.petadmin.name|Set the name tag of a player's pet's mount|
@@ -51,6 +51,8 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |echopet.pet.*|All permissions under the `/pet` command|
 |echopet.pet.type.*|All pet type permissions|
 |echopet.pet.data.*|All data type permissions|
+|echopet.pet.ride.*|All ride permissions|
+|echopet.pet.hat.*|All hat permissions|
 |echopet.pet.default.*|All permissions under `/pet default <...>`|
 |echopet.pet.default.set.type.*|All pet types for `/pet default set <...>`|
 
@@ -61,6 +63,8 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |echopet.petadmin.*|All permissions under the `/petadmin` command|
 |echopet.petadmin.type.*|All pet type permissions for PetAdmin commands|
 |echopet.petadmin.data.*|All data type permissions for PetAdmin commands|
+|echopet.petadmin.ride.*|All ride permissions for PetAdmin commands|
+|echopet.petadmin.hat.*|All hat permissions for PetAdmin commands|
 |echopet.petadmin.default.*|All permissions under `/petadmin default <...>`|
 |echopet.petadmin.default.set.type.*|All pet types for `/petadmin default set <...>`|
 
