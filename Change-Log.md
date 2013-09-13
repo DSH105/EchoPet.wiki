@@ -1,3 +1,38 @@
+## 2.0.8
+
+**Compatible with CB 1.6.2-R0.1, CB 1.6.2-R0.2, CB 1.6.2-R1.0 and CB 1.6.2-R1.1**
+* Add two new Pets
+    * EnderDragon
+    * Giant
+* Implement a new Menu type: the Pet Selector
+    * Allows players to select Pets and perform some basic commands from a  GUI Menu
+* Split permissions for hat and ride commands to 'echopet.pet.hat.<type>'
+* Add Tab Completion to the Pet command
+* Pets can now fly, as determined in the config.yml
+* Pets will now respawn with their owner
+* Fix some compatibility with BungeeCord/LilyPad
+* Fix the 'Shield' value for Withers not working
+* Improve MultiWorld travel
+* Add some new commands
+    * /pet select
+    * /pet selector
+* Add some new PetAdmin commands
+    * /petadmin menu <player>
+    * /petadmin call <player>
+    * /petadmin show <player>
+    * /petadmin hide <player>
+    * /petadmin select <player>
+    * /petadmin selector <player>
+* Individual configuration for ride speed and jump height
+* Fix mounts not loading properly
+* Fix an exception in smaller inventories (e.g. Anvil) being parsed by this plugin
+* Fix some compatibility with Mob Spawners
+* Fix infinite Pets glitch with '/pet show'
+* Fix a problem with the default perm
+* Correctly name 'Red' in the Ocelot PetMenu
+* Implement new config.yml options
+* Improve the API
+
 ## 2.0.7
 **Compatible with CB 1.6.2-R0.1 and CB 1.6.2-R0.2**
 * Show correct command name on errors
