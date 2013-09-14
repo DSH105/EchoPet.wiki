@@ -18,6 +18,11 @@ The following table can be used as a guide to configuring the config.yml, genera
 |sql.database|EchoPet|Database Name|
 |sql.username|none|Database Authentication|
 |sql.password|none|Database Authentication|
+|petSelector.giveOnJoin.enable|Boolean value. *True*: Players will be given the PetSelector item upon joining the server.
+|petSelector.giveOnJoin.usePerm|Boolean value. *True*: Players will be check for the permission set below before being given the Pet Selector item.|
+|petSelector.giveOnJoin.perm|The permission to be use if **petSelector.usePerm** is set to true.|
+|petSelector.clearInvOnJoin|Boolean value. *True*: On joining, each player's inventory will be cleared.|
+|petSelector.slot|The inventory slot that the Pet Selector will be placed in.
 |debug|false|Activates the EchoPet Debug Logger. If an issue is found with the plugin, activate this to find any important stack traces for the developer.|
 |autoSave|true|Controls activation of the EchoPet AutoSave Function. Useful to prevent data loss in the event of a server crash.|
 |autoSaveTimer|180|The interval at which AutoSave will save all pets to a file.|
