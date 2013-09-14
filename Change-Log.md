@@ -1,4 +1,4 @@
-## 2.0.8
+## 2.0.9
 
 **Compatible with CB 1.6.2-R0.1, CB 1.6.2-R0.2, CB 1.6.2-R1.0 and CB 1.6.2-R1.1**
 * Add two new Pets
