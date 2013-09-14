@@ -4,6 +4,8 @@ Pet Types available in the EchoPet plugin are as follows. The types are grouped 
 
 Ghast, Snowman and Horse pets are only available in 2.0.4 and after.
 
+EnderDragon and Giant pets are only available in 2.0.8 and after.
+
 **Passive Mobs**
 
 |Pet Type|   |Available Data Values|
