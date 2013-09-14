@@ -36,7 +36,9 @@ Ghast, Snowman and Horse pets are only available in 2.0.4 and after.
 |Blaze|![Blaze](http://images.wikia.com/minecraft/images/3/31/Blaze_Face.png)|Fire|
 |Cave Spider|![CaveSpider](http://images.wikia.com/minecraft/images/6/6b/CaveSpiderFace.png)||
 |Creeper|![Creeper](http://images.wikia.com/minecraft/images/5/5e/CreeperFace.png)|Power|
+|EnderDragon|![EnderDragon](http://images.wikia.com/minecraft/images/4/48/Enderdragon_Face.png)||
 |Ghast|![Ghast](http://images.wikia.com/minecraft/images/7/70/GhastFace.png)||
+|Giant|![Giant](http://images.wikia.com/minecraft/images/b/b2/ZombieFace.png)||
 |MagmaCube|![MagmaCube](http://images.wikia.com/minecraft/images/0/09/Magma_Cube_Face.png)|Small, Medium, Large|
 |Silverfish|![Silverfish](http://images.wikia.com/minecraft/images/4/41/SilverfishFace.png)||
 |Skeleton|![Skeleton](http://images.wikia.com/minecraft/images/d/dc/SkeletonFace.png)|Wither|
