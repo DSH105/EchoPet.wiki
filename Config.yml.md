@@ -20,7 +20,7 @@ The following table can be used as a guide to configuring the config.yml, genera
 |sql.password|none|Database Authentication|
 |petSelector.giveOnJoin.enable|true|Boolean value. *True*: Players will be given the PetSelector item upon joining the server.|
 |petSelector.giveOnJoin.usePerm|false|Boolean value. *True*: Players will be check for the permission set below before being given the Pet Selector item.|
-|petSelector.giveOnJoin.perm|echopet.selector.join|The permission to be use if **petSelector.usePerm** is set to true.|
+|petSelector.giveOnJoin.perm|echopet.selector.join|The permission to be used if **petSelector.usePerm** is set to true.|
 |petSelector.slot|8|The inventory slot that the Pet Selector will be placed in. 8 is the last slot on the hotbar.|
 |petSelector.clearInvOnJoin|false|Boolean value. *True*: On joining, each player's inventory will be cleared.|
 |debug|false|Activates the EchoPet Debug Logger. If an issue is found with the plugin, activate this to find any important stack traces for the developer.|
