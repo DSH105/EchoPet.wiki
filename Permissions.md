@@ -108,4 +108,8 @@ Data Type Permissions are in the following format:
 For example, in order to use the **Power** Data Type for Creepers, the player will need:
 > `echopet.pet.data.power`
 
+All data type permissions are as they appear in the Config.yml (in lower case).
+For example, to reset a Horse's armour, a player will need:
+> `echopet.pet.data.noarmour`
+
 Note that this does not account for the `echopet.pet.type.creeper` permission.
