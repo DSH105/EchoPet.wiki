@@ -109,7 +109,7 @@ For example, in order to use the **Power** Data Type for Creepers, the player wi
 > `echopet.pet.data.power`
 
 All data type permissions are as they appear in the Config.yml (in lower case).
-For example, to reset a Horse's armour, a player will need:
-> `echopet.pet.data.noarmour`
+For example, to reset a Horse's markings, a player will need:
+> `echopet.pet.data.nomarking`
 
 Note that this does not account for the `echopet.pet.type.creeper` permission.
