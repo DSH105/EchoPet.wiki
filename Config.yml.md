@@ -99,3 +99,19 @@ Each Pet has multiple configurable options specific to each type. There are thre
             baby: true
             black: false
     ````
+
+### Worlds Section
+
+This Configuration Section allows server owners to block and allow Pets in certain worlds. The default world is automatically loaded into the file. Other worlds need to be added manually.
+
+The following example allows Pets in the `world` and `world_nether` worlds, but not in `world_the_end`. Note that there is **TWO** spaces before the world name (not a tab space).
+
+````
+worlds:
+  world: true
+  world_nether: true
+  world_the_end: false
+enableWorldsByDefault: true
+````
+
+The `enableWorldsByDefault` option will enable/disable Pets for any worlds not mentioned.
