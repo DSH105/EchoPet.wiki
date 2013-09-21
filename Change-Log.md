@@ -1,3 +1,32 @@
+## 2.0.10
+
+**ONLY compatible with CB 1.6.4-R0.1**
+
+**This update is mainly bug fixes and improvements**
+* Pets can now be disabled in certain worlds
+* Fix unnecessary 'spam' of messages when opening the Pet Selector
+* Pets can become invisible by holding shift and applying an invisibility potion to the owner (configurable).
+* Disable crafting with the Pet Selector
+* Split Pet Selector command permissions to **echopet.pet.select** and **echopet.pet.select**
+* Add support for disabling messages
+* Fix strange horse behaviour
+* Make **petSelector.slot** more user friendly - 9 is now the last hot bar slot
+* Changes and improvements to the PetData system
+* Make the no-permission message customisable
+* Make Pet Selector commands dynamic
+* Fix EnderDragon sidewards controls
+* Move Pet Selector config options
+* Fix flying Pets launching backwards on double tapping Space Bar (while in Creative mode)
+* Add Iron Golem to the Pet Selector
+* Remove update check if version is incorrect
+* Wolves can't be angry and tamed simultaneously
+* Set Skeleton equipment when changed by PetMenu
+* Make hatted Pets face the front
+
+**API Changes:**
+
+* Add the option to save a Pet when removing it (removePet())
+
 ## 2.0.9
 
 **Compatible with CB 1.6.2-R0.1, CB 1.6.2-R0.2, CB 1.6.2-R1.0 and CB 1.6.2-R1.1**
