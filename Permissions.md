@@ -1,8 +1,8 @@
 ----
 Key:
 
-* (variable) - Optional
-* [variable] - Optional
+* <font color="orange">(variable)</font> - Required
+* <font color="green">[variable]</font> - Optional
 
 See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed explanations on each of the commands.
 
@@ -13,7 +13,7 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |Command|Permission|Action|
 |:-----:|:--------:|:----:|
 |/pet help|echopet.pet|View the EchoPet help menu|
-|/pet (type):[data],[data];[name] [mount]:[data];[name]|echopet.pet.type.(pet) & echopet.pet.type.[mount]|Spawn a pet by your side|
+|/pet <font color="orange">(type)</font>:<font color="green">[data]</font>,<font color="green">[data]</font>;<font color="green">[name]</font> <font color="green">[mount]</font>:<font color="green">[data]</font>;<font color="green">[name]</font>|echopet.pet.type.(pet) & echopet.pet.type.[mount]|Spawn a pet by your side|
 |/pet remove|echopet.pet.remove|Remove your current pet|
 |/pet list|echopet.pet.list|List the pet types|
 |/pet info|echopet.pet.info|Provides info on your current pet|
@@ -23,11 +23,11 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/pet show|echopet.pet.show|Show your hidden pet|
 |/pet hide|echopet.pet.hide|Hide your current pet|
 |/pet call|echopet.pet.call|Call your pet to your side|
-|/pet name (name)|echopet.pet.name|Set the name tag of your current pet.|
-|/pet mount (type):[data];[name]|echopet.pet.type.(mount)|Changes the mount type of your current pet|
-|/pet name mount (name)|echopet.pet.name|Set the name tag of your pet's mount|
+|/pet name <font color="orange">(name)</font|echopet.pet.name|Set the name tag of your current pet.|
+|/pet mount <font color="orange">(type)</font>:<font color="green">[data]</font>;<font color="green">[name]</font>|echopet.pet.type.(mount)|Changes the mount type of your current pet|
+|/pet name mount <font color="orange">(name)</font>|echopet.pet.name|Set the name tag of your pet's mount|
 |/pet mount remove|echopet.pet.remove|Remove your current pet|
-|/pet default set (type):[data],[data];[name] [mount]:[data],[data];[name]|echopet.pet.default.set.type.(pet) & echopet.pet.default.set.type.[mount]|Set the default pet for when you log in|
+|/pet default set <font color="orange">(type)</font>:<font color="green">[data]</font>,<font color="green">[data]</font>;<font color="green">[name]</font> <font color="green">[mount]</font>:<font color="green">[data]</font>,<font color="green">[data]</font>;<font color="green">[name]</font>|echopet.pet.default.set.type.(pet) & echopet.pet.default.set.type.[mount]|Set the default pet for when you log in|
 |/pet default set current|echopet.pet.default.pet.set.current|Set the default pet to your current pet|
 |/pet default remove|echopet.pet.default.remove|Remove your default pet|
 |/pet select|echopet.pet.select|Open the Pet Selector GUI menu|
@@ -53,25 +53,25 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |:-----:|:--------:|:----:|
 |/petadmin reload|echopet.petadmin.reload|
 |/petadmin help|echopet.petadmin.help|View the PetAdmin Help Menu|
-|/petadmin (player) (type):[data];[name] [mount]:[data];[name]|echopet.petadmin.type.(type) & echopet.petadmin.type.[mount]|Spawn a pet by a player's side|
-|/petadmin remove (player)|echopet.petadmin.remove|Remove a player's pet|
+|/petadmin <font color="orange">(player) (type)</font>:<font color="green">[data]</font>;<font color="green">[name]</font> <font color="green">[mount]</font>:<font color="green">[data]</font>;<font color="green">[name]</font>|echopet.petadmin.type.(type) & echopet.petadmin.type.[mount]|Spawn a pet by a player's side|
+|/petadmin remove <font color="orange">(player)</font>|echopet.petadmin.remove|Remove a player's pet|
 |/petadmin list|echopet.petadmin.list|List the pet types|
-|/petadmin info (player)|echopet.petadmin.info|Provides info on a player's current pet|
-|/petadmin ride (player)|echopet.petadmin.ride.(pet)|Force a player to ride their pet|
-|/petadmin hat (player)|echopet.petadmin.hat.(pet)|Force a player to wear their pet on their head|
-|/petadmin menu (player)|echopet.petadmin.menu|Open the Data Menu GUI for your pet|
-|/petadmin show (player)|echopet.petadmin.show|Show a player's hidden pet|
-|/petadmin hide (player)|echopet.petadmin.hide|Hide a player's current pet|
-|/petadmin call (player)|echopet.petadmin.call|Call a player's pet to their side|
-|/petadmin name (player) (name)|echopet.petadmin.name|Set the name tag of a player's pet|
-|/petadmin mount (player) (type):[data];[name]|echopet.petadmin.type.(mount)|Changes the mount type of a player's current pet|
-|/petadmin name (player) mount (name)|echopet.petadmin.name|Set the name tag of a player's pet's mount|
-|/petadmin mount (player) remove|echopet.petadmin.remove|Remove a player's current pet|
-|/petadmin default (player) set (type):[data],[data];[name] [mount]:[data],[data];[name]|echopet.petadmin.default.set.type.(pet) & echopet.petadmin.default.set.type.[mount]|Set the default pet for when a certain player logs in|
-|/petadmin default (player) set current|echopet.petadmin.default.pet.set.current|Set the default pet of a player to their current pet|
-|/petadmin default (player) remove|echopet.petadmin.default.remove|Remove a player's default pet|
-|/petadmin select (player)|echopet.petadmin.select|Open the Pet Selector GUI menu for another player|
-|/petadmin selector (player)|echopet.petadmin.selector|Give another player the Pet Selector|
+|/petadmin info <font color="orange">(player)</font>|echopet.petadmin.info|Provides info on a player's current pet|
+|/petadmin ride <font color="orange">(player)</font>|echopet.petadmin.ride.(pet)|Force a player to ride their pet|
+|/petadmin hat <font color="orange">(player)</font>|echopet.petadmin.hat.(pet)|Force a player to wear their pet on their head|
+|/petadmin menu <font color="orange">(player)</font>|echopet.petadmin.menu|Open the Data Menu GUI for your pet|
+|/petadmin show <font color="orange">(player)</font>|echopet.petadmin.show|Show a player's hidden pet|
+|/petadmin hide <font color="orange">(player)</font>|echopet.petadmin.hide|Hide a player's current pet|
+|/petadmin call <font color="orange">(player)</font>|echopet.petadmin.call|Call a player's pet to their side|
+|/petadmin name <font color="orange">(player) (name)</font>|echopet.petadmin.name|Set the name tag of a player's pet|
+|/petadmin mount <font color="orange">(player) (type)</font>:<font color="green">[data]</font>;<font color="green">[name]</font>|echopet.petadmin.type.(mount)|Changes the mount type of a player's current pet|
+|/petadmin name <font color="orange">(player)</font> mount <font color="orange">(name)</font>|echopet.petadmin.name|Set the name tag of a player's pet's mount|
+|/petadmin mount <font color="orange">(player)</font> remove|echopet.petadmin.remove|Remove a player's current pet|
+|/petadmin default <font color="orange">(player)</font> set <font color="orange">(type)</font>:<font color="green">[data]</font>,<font color="green">[data]</font>;<font color="green">[name]</font> <font color="green">[mount]</font>:<font color="green">[data]</font>,<font color="green">[data]</font>;<font color="green">[name]</font>|echopet.petadmin.default.set.type.(pet) & echopet.petadmin.default.set.type.[mount]|Set the default pet for when a certain player logs in|
+|/petadmin default <font color="orange">(player)</font> set current|echopet.petadmin.default.pet.set.current|Set the default pet of a player to their current pet|
+|/petadmin default <font color="orange">(player)</font> remove|echopet.petadmin.default.remove|Remove a player's default pet|
+|/petadmin select <font color="orange">(player)</font>|echopet.petadmin.select|Open the Pet Selector GUI menu for another player|
+|/petadmin selector <font color="orange">(player)</font>|echopet.petadmin.selector|Give another player the Pet Selector|
 
 ### Group Nodes
 
