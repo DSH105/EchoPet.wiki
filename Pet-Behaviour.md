@@ -19,7 +19,7 @@ Unless the data is toggle-able, options in the Main PetMenu open a DataMenu to f
 
 A **Fire** effect will play when data is turned on, and a **Rainbow Smoke** effect when data is turned off.
 
-## Pet Selector
+### Pet Selector
 
 The Pet Selector is another custom GUI Menu that provides access to all the available Pets in the plugin, as well as a variety of useful one-click commands. It can be accessed by issuing the command, `/pet select`, or clicking the plugin's custom bone item. This can be gained on log-in (can be changed in the `config.yml`), or by using the `/pet selector` command.
 
