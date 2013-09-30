@@ -52,7 +52,8 @@ Key:
     * Ride your Pet
         * Pets can be controlled using the `W``A``S``D` and `Space Bar` Keys
         * See the documentation on [Ride Mode And Hat Mode](https://github.com/DSH105/EchoPet/wiki/Pet-Behaviour#ride-mode-and-hat-mode) for more information
-    * <font color="red">echopet.pet.ride</font>
+    * <font color="red">echopet.pet.ride.(type)</font>
+    * <font color="purple">echopet.pet.ride.*</font>
     * <font color="purple">echopet.pet.*</font>
 
 ***
@@ -61,7 +62,42 @@ Key:
     * Set your Pet as a Hat
         * Pets appear to ride higher on the Owner's Client to prevent large view obstruction
         * See the documentation on [Ride Mode And Hat Mode](https://github.com/DSH105/EchoPet/wiki/Pet-Behaviour#ride-mode-and-hat-mode) for more information
-    * <font color="red">echopet.pet.hat</font>
+    * <font color="red">echopet.pet.hat.(type)</font>
+    * <font color="purple">echopet.pet.hat.*</font>
+    * <font color="purple">echopet.pet.*</font>
+
+***
+
+* /pet <font color="orange">menu</font>
+    * Open the Data Menu GUI for your current Pet
+        * Opens a menu with various options for configuring your Pet
+        * Boolean values are toggles
+    * <font color="red">echopet.pet.menu</font>
+    * <font color="purple">echopet.pet.*</font>
+
+***
+
+* /pet <font color="orange">show</font>
+    * Shows any saved or hidden Pets
+    * <font color="red">echopet.pet.show</font>
+    * <font color="purple">echopet.pet.*</font>
+
+***
+
+* /pet <font color="orange">hide</font>
+    * Hides your currently active Pet
+        * Pets will only remain hidden for the duration of your current session
+        * This can be reversed using `/pet show`
+    * <font color="red">echopet.pet.hide</font>
+    * <font color="purple">echopet.pet.*</font>
+
+***
+
+* /pet <font color="orange">call</font>
+    * Calls your current Pet to your side
+        * Teleports your current Pet to your location
+        * Useful if the Pet AI is having difficulty locating the owner
+    * <font color="red">echopet.pet.call</font>
     * <font color="purple">echopet.pet.*</font>
 
 ***
@@ -169,3 +205,28 @@ Key:
             * <font color="red">echopet.pet.default.remove</font>
             * <font color="purple">echopet.pet.*</font>
             * <font color="purple">echopet.pet.default.*</font>
+
+***
+
+
+* /pet <font color="orange">select</font>
+    * Open the Pet Selector GUI Menu
+        * Opens a menu with various options for selecting Pets
+        * Also contains icons for the basic commands
+    * <font color="red">echopet.pet.select</font>
+    * <font color="purple">echopet.pet.*</font>
+
+***
+
+
+* /pet <font color="orange">selector</font>
+    * Give yourself the Pet Selector item
+        * Interacting with this item in hand will open the Pet Selector GUI
+    * <font color="red">echopet.pet.selector</font>
+    * <font color="purple">echopet.pet.*</font>
+
+***
+
+## Admin Commands
+
+The EchoPet PetAdmin commands are based off the basic ones listed above. A full list of Admin Commands can be found on the [Permissions Wiki](https://github.com/DSH105/EchoPet/wiki/Permissions#admin-commands) page.
