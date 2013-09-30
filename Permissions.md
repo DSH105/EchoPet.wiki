@@ -31,6 +31,8 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 
 ----
 
+### Admin Commands
+
 |Command|Permission|Action|
 |:-----:|:--------:|:----:|
 |/petadmin reload|echopet.petadmin.reload|
