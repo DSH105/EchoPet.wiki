@@ -15,6 +15,10 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/pet info|echopet.pet.info|Provides info on your current pet|
 |/pet ride|echopet.pet.ride.(pet)|Ride and control your pet|
 |/pet hat|echopet.pet.hat.(pet)|Place your pet on your head and wear it like a hat|
+|/pet menu|echopet.pet.menu|Open the Data Menu GUI for your pet|
+|/pet show|echopet.pet.show|Show your hidden pet|
+|/pet hide|echopet.pet.hide|Hide your current pet|
+|/pet call|echopet.pet.call|Call your pet to your side|
 |/pet name (name)|echopet.pet.name|Set the name tag of your current pet.|
 |/pet mount (type):[data];[name]|echopet.pet.type.(mount)|Changes the mount type of your current pet|
 |/pet name mount (name)|echopet.pet.name|Set the name tag of your pet's mount|
@@ -22,11 +26,14 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/pet default set (type):[data],[data];[name] [mount]:[data],[data];[name]|echopet.pet.default.set.type.(pet) & echopet.pet.default.set.type.[mount]|Set the default pet for when you log in|
 |/pet default set current|echopet.pet.default.pet.set.current|Set the default pet to your current pet|
 |/pet default remove|echopet.pet.default.remove|Remove your default pet|
+|/pet select|echopet.pet.select|Open the Pet Selector GUI menu|
+|/pet selector|echopet.pet.selector|Give yourself the Pet Selector|
 
 ----
 
 |Command|Permission|Action|
 |:-----:|:--------:|:----:|
+|/petadmin reload|echopet.petadmin.reload|
 |/petadmin help|echopet.petadmin.help|View the PetAdmin Help Menu|
 |/petadmin (player) (type):[data];[name] [mount]:[data];[name]|echopet.petadmin.type.(type) & echopet.petadmin.type.[mount]|Spawn a pet by a player's side|
 |/petadmin remove (player)|echopet.petadmin.remove|Remove a player's pet|
@@ -34,6 +41,10 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/petadmin info (player)|echopet.petadmin.info|Provides info on a player's current pet|
 |/petadmin ride (player)|echopet.petadmin.ride.(pet)|Force a player to ride their pet|
 |/petadmin hat (player)|echopet.petadmin.hat.(pet)|Force a player to wear their pet on their head|
+|/petadmin menu (player)|echopet.petadmin.menu|Open the Data Menu GUI for your pet|
+|/petadmin show (player)|echopet.petadmin.show|Show a player's hidden pet|
+|/petadmin hide (player)|echopet.petadmin.hide|Hide a player's current pet|
+|/petadmin call (player)|echopet.petadmin.call|Call a player's pet to their side|
 |/petadmin name (player) (name)|echopet.petadmin.name|Set the name tag of a player's pet|
 |/petadmin mount (player) (type):[data];[name]|echopet.petadmin.type.(mount)|Changes the mount type of a player's current pet|
 |/petadmin name (player) mount (name)|echopet.petadmin.name|Set the name tag of a player's pet's mount|
@@ -41,6 +52,8 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/petadmin default (player) set (type):[data],[data];[name] [mount]:[data],[data];[name]|echopet.petadmin.default.set.type.(pet) & echopet.petadmin.default.set.type.[mount]|Set the default pet for when a certain player logs in|
 |/petadmin default (player) set current|echopet.petadmin.default.pet.set.current|Set the default pet of a player to their current pet|
 |/petadmin default (player) remove|echopet.petadmin.default.remove|Remove a player's default pet|
+|/petadmin select (player)|echopet.petadmin.select|Open the Pet Selector GUI menu for another player|
+|/petadmin selector (player)|echopet.petadmin.selector|Give another player the Pet Selector|
 
 ----
 
