@@ -6,6 +6,10 @@ Key:
 
 See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed explanations on each of the commands.
 
+----
+
+## Basic Commands
+
 |Command|Permission|Action|
 |:-----:|:--------:|:----:|
 |/pet help|echopet.pet|View the EchoPet help menu|
@@ -29,9 +33,21 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/pet select|echopet.pet.select|Open the Pet Selector GUI menu|
 |/pet selector|echopet.pet.selector|Give yourself the Pet Selector|
 
+### Group Nodes
+
+|Node|Function|
+|:--:|:------:|
+|echopet.pet.*|All permissions under the `/pet` command|
+|echopet.pet.type.*|All pet type permissions|
+|echopet.pet.data.*|All data type permissions|
+|echopet.pet.ride.*|All ride permissions|
+|echopet.pet.hat.*|All hat permissions|
+|echopet.pet.default.*|All permissions under `/pet default <...>`|
+|echopet.pet.default.set.type.*|All pet types for `/pet default set <...>`|
+
 ----
 
-### Admin Commands
+## Admin Commands
 
 |Command|Permission|Action|
 |:-----:|:--------:|:----:|
@@ -57,21 +73,7 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/petadmin select (player)|echopet.petadmin.select|Open the Pet Selector GUI menu for another player|
 |/petadmin selector (player)|echopet.petadmin.selector|Give another player the Pet Selector|
 
-----
-
 ### Group Nodes
-
-|Node|Function|
-|:--:|:------:|
-|echopet.pet.*|All permissions under the `/pet` command|
-|echopet.pet.type.*|All pet type permissions|
-|echopet.pet.data.*|All data type permissions|
-|echopet.pet.ride.*|All ride permissions|
-|echopet.pet.hat.*|All hat permissions|
-|echopet.pet.default.*|All permissions under `/pet default <...>`|
-|echopet.pet.default.set.type.*|All pet types for `/pet default set <...>`|
-
-----
 
 |Node|Function|
 |:--:|:------:|
@@ -83,7 +85,7 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |echopet.petadmin.default.*|All permissions under `/petadmin default <...>`|
 |echopet.petadmin.default.set.type.*|All pet types for `/petadmin default set <...>`|
 
-### Full List Of Pet Type Permissions
+## Full List Of Pet Type Permissions
 
 |Pet Type|Image|Permission|
 |:------:|:---:|:--------:|
