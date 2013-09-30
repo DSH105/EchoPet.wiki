@@ -37,7 +37,7 @@ Pets can be controlled using the `W``A``S``D` and `Space Bar` keys, similar to r
 
 Hat Mode can also be activated through the PetMenu (or using `/pet hat`), triggering a **Portal** effect as an indication. When activated, the Pet rides on its owner’s head.
 
-# EnderDragon Control
+### EnderDragon Control
 
 The EnderDragon acts slightly different to other flying Pets. It will:
 * Stay airborne if its owner does not move
