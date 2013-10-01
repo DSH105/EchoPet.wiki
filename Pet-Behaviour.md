@@ -50,3 +50,7 @@ Flying speed is not configurable for EnderDragons.
 Pets are Multi-Dimensional (as of `v2.0.6`) and follow their owner through both Nether and MultiWorld Portals (e.g. MultiVerse).
 
 ~~There are currently issues involved with BungeeCord/LilyPad Portals. It is advised to watch [Issue #37](https://github.com/DSH105/EchoPet/issues/37).~~ This has been resolved.
+
+### VanishNoPacket
+
+EchoPet is compatible with VanishNoPacket. Pets will vanish when their owner switches between being visible and invisible.
