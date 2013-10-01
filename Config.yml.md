@@ -119,6 +119,7 @@ worlds:
   world_nether: true
   world_the_end: false
 enableWorldsByDefault: true
+
 ````
 
 The `enableWorldsByDefault` option will enable/disable Pets for any worlds not mentioned.
@@ -129,14 +130,13 @@ This Configuration section controls the regions in which Pets are disabled and e
 
 In the following example, Pets are disabled in the `nopets` and `minigame` WorldGuard regions, and enabled by default in all other regions. Areas with no defined region follow the default setting.
 
-```
+````
 worldguard:
   regions:
     nopets: false
     minigame: false
     allowByDefault: true
   regionEnterCheck: true
-
-```
+````
 
 The `worldguard.regionEnterCheck` value controls the PlayerMoveListener for Regions. If set to true, Players entering a region in which Pets are disabled will have their Pet automatically removed. This may be disabled for CPU Usage and Performance reasons.
