@@ -10,7 +10,7 @@ The following table can be used as a guide to configuring the config.yml, genera
 |commandString|pet|The string used when registering the plugin’s main command. If it is set to **ec**, the main command will be `/ec`.|
 |autoUpdate|false|Boolean value that determines whether the plugin automatically downloads new releases without notifying the console.|
 |checkForUpdates|true|Boolean value. Activates or deactivates the AutoUpdate Checker. Players with the **echopet.update** permission will be notified of updates if set to true.|
-|sql.override|true|If true, Pets saved to a MySQL Database will override those saved to a file (Default and AutoSave Pets)|
+|sql.overrideFile|true|If true, Pets saved to a MySQL Database will override those saved to a file (Default and AutoSave Pets)|
 |sql.timeout|30|Time, in minutes before the MySQL Connection is reset|
 |sql.use|false|Whether or not to utilise MySQL|
 |sql.host|localhost|Database Host|
@@ -21,24 +21,13 @@ The following table can be used as a guide to configuring the config.yml, genera
 |petSelector.giveOnJoin.enable|true|Boolean value. *True*: Players will be given the PetSelector item upon joining the server.|
 |petSelector.giveOnJoin.usePerm|false|Boolean value. *True*: Players will be check for the permission set below before being given the Pet Selector item.|
 |petSelector.giveOnJoin.perm|echopet.selector.join|The permission to be used if **petSelector.usePerm** is set to true.|
-|petSelector.giveOnJoin.slot|8|The inventory slot that the Pet Selector will be placed in. 8 is the last slot on the hotbar.|
+|petSelector.giveOnJoin.slot|9|The inventory slot that the Pet Selector will be placed in. 8 is the last slot on the hotbar.|
 |petSelector.clearInvOnJoin|false|Boolean value. *True*: On joining, each player's inventory will be cleared.|
-|debug|false|Activates the EchoPet Debug Logger. If an issue is found with the plugin, activate this to find any important stack traces for the developer.|
 |autoSave|true|Controls activation of the EchoPet AutoSave Function. Useful to prevent data loss in the event of a server crash.|
 |autoSaveTimer|180|The interval at which AutoSave will save all pets to a file.|
-|requireDefaultPerm|false|If true, the older **echopet.echopet** permission will be required for using the plugin. Only in place to ease transition to the new permissions system in EchoPet 2.|
-|petTagVisible|true|Boolean value. *True*: Pet Name Tags will always be visible. *False*: Pet Name Tags will only be visible when a player hovers over them.|
-|startWalkDistance|12|Distance away from the player before their Pet navigates towards them. 12 equates to approx 4 blocks.|
-|stopWalkDistance|8|Distance away from the player before their Pet stops navigating towards them.|
-|teleportDistance|30|Distance away from the player before their Pet teleports.|
-|flyTeleport|false|Boolean value. *True*: As previously in EchoPet 1.5, Pets will continually teleport to their owner if they are flying. *False*: Pets will remain on the ground and only teleport if the player gets too far away.|
-|attack.canAttackPlayers|false|Whether Pets are allowed to attack players|
-|attack.lockRange|10|Distance away a target can be before a Pet locks on.|
-|attack.ticksBetweenAttacks|20|Time in ticks between each attack.|
-|autoLoadSavedPets|true|Boolean value. *True*: Pets saved by AutoSave are automatically loaded when the owner logs in.|
-|multiworldSaveLoadOverride|true|When true, if *autoLoadSavedPets* is set to false, Pets will still be loaded when players switch worlds
-|sendPetLoadMessage|true|If *autoLoadSavedPets* is true, send a message that a Pet was loaded|
-|autoLoadDefaultPets|true|Loading of set default pets can be globally disabled.|
+|loadSavedPets|true|Auto-load pets from last session
+|multiworldLoadOverride|true|When true, if *loadSavedPets* is set to false, Pets will still be loaded when players switch worlds
+|sendLoadMessage|true|If *autoLoadSavedPets* is true, send a message that a Pet was loaded|
 |sendForceMessage|true|If a data value is forced by configuration (see below), a message will be sent to the player notifying them of forced data.|
 
 ----
@@ -48,6 +37,16 @@ The following table can be used as a guide to configuring the config.yml, genera
 Each Pet has multiple configurable options specific to each type. There are three values that are common to all Pet Types:
 * Enable (`pets.<type>.enable`)
     * Able to block specific Pet Types server-side
+* Tag Visible (`pets.<type>.tagVisible`)
+    * Defines if the Pet's name tag is permanently visible or only on roll-over
+* Open DataMenu on Interact (`pets.<type>.interactMenu`)
+    * Defines if the Pet's DataMenu opens when the owner interacts with it
+* Start Follow Distance (`pets.<type>.startFollowDistance`)
+    * Range away from the owner before the Pet starts following
+* Stop Follow Distance (`pets.<type>.stopFollowDistance`)
+    * Range away from the owner before the Pet stops following
+* Teleport Distance (`pets.<type>.teleportDistance`)
+    * Range away from the owner before the Pet teleports
 * Default Pet Name (`pets.<type>.defaultName`)
     * The name every Pet is given when spawned without one
     * If this value contains `(user)`, the owner's name will be inserted
@@ -67,9 +66,17 @@ Each Pet has multiple configurable options specific to each type. There are thre
 
         > DSH105's Pet
 
-* Attack Damage (`pets.<type>.attackDamage`)
+* Attack Damage (`pets.<type>.attack.damage`)
     * The amount of damage each Pet does when attacking a target.
-* Health (`pets.<type>.health`)
+* Player Attack (`pets.<type>.attack.canAttackPlayers`)
+    * Defines whether the Pet can attack player targets
+* Attack Lock Range (`pets.<type>.attack.lockRange`)
+    * Distance between a target that a Pet can lock onto
+* Attack Cooldown (`pets.<type>.attack.ticksBetweenAttacks`)
+    * Time (in ticks) between each Pet attack
+* Lose Health (`pets.<type>.attack.loseHealth`)
+    * Defines whether the Pet can take damage
+* Health (`pets.<type>.attack.health`)
     * The amount of damage each Pet can take before dying.
 * Speed Whilst Ridden (`pets.<type>.rideSpeed`)
     * The speed at which a Pet travels when ridden by its owner.
@@ -115,3 +122,20 @@ enableWorldsByDefault: true
 ````
 
 The `enableWorldsByDefault` option will enable/disable Pets for any worlds not mentioned.
+
+### Region Blacklist Section
+
+This Configuration section controls the regions in which Pets are disabled and enabled. When the Config.yml is first generated, an example is produced, similar to the setup below.
+
+In the following example, Pets are disabled in the `nopets` and `minigame` WorldGuard regions, and enabled by default in all other regions. Areas with no defined region follow the default setting.
+
+```
+worldguard:
+  regions:
+    nopets: false
+    minigame: false
+    allowByDefault: true
+  regionEnterCheck: true
+```
+
+The `worldguard.regionEnterCheck` value controls the PlayerMoveListener for Regions. If set to true, Players entering a region in which Pets are disabled will have their Pet automatically removed. This may be disabled for CPU Usage and Performance reasons.
