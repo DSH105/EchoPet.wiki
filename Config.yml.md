@@ -119,7 +119,6 @@ worlds:
   world_nether: true
   world_the_end: false
 enableWorldsByDefault: true
-
 ````
 
 The `enableWorldsByDefault` option will enable/disable Pets for any worlds not mentioned.
