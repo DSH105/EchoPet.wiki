@@ -136,6 +136,7 @@ worldguard:
     minigame: false
     allowByDefault: true
   regionEnterCheck: true
+
 ```
 
 The `worldguard.regionEnterCheck` value controls the PlayerMoveListener for Regions. If set to true, Players entering a region in which Pets are disabled will have their Pet automatically removed. This may be disabled for CPU Usage and Performance reasons.
