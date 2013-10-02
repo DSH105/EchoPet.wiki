@@ -1,3 +1,18 @@
+## 2.0.11
+
+**ONLY compatible with CB 1.6.4-R0.1**
+
+* Add VanishNoPacket support
+* Add WorldGuard region blacklist to config.yml
+* Add **/petadmin reload** to reload the config.yml
+* Fix being able to take items out of any GUI Menu
+* Fix Pet Selector config options
+* Address some Pet loading issues
+* Fix an exception when clicking in a furnace
+* Implement a new log file (EchoPet.log)
+* Rewrite Configuration file generation and remove some outdated options
+* Fix an ArrayOutOfIndexException involved with the Pet Selector
+
 ## 2.0.10
 
 **ONLY compatible with CB 1.6.4-R0.1**
