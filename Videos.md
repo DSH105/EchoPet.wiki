@@ -9,6 +9,9 @@ English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=WUq0Gacz
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=YDqzIpZlLZQ" target="_blank"><img src="http://img.youtube.com/vi/YDqzIpZlLZQ/0.jpg" alt="Bukkit Plugin Tutorials - EchoPet" width="480" height="360" border="10" /></a>|[coolvids566](http://www.youtube.com/user/coolvids566)|[michael566](http://dev.bukkit.org/profiles/michael566/)
 |Portuguese|<a href="http://www.youtube.com/watch?feature=player_embedded&v=Ekdbae27YZ4" target="_blank"><img src="http://img.youtube.com/vi/Ekdbae27YZ4/0.jpg" alt="[Tutorial] EchoPet - Pets e Baby Pets Minecraft" width="480" height="360" border="10" /></a>|[AbsintoJ](http://www.youtube.com/user/AbsintoJ/)|[absintoj](http://dev.bukkit.org/profiles/absintoj/)
 French|<a href="http://www.youtube.com/watch?feature=player_embedded&v=0oyTNasG51Q" target="_blank"><img src="http://img.youtube.com/vi/0oyTNasG51Q/0.jpg" alt="Plugin Minecraft Bukkit : Minecraft Plugin EchoPet Mise à jour 1.6" width="480" height="360" border="10" /></a>|[Craftateam931](http://www.youtube.com/user/Craftateam931/)|[Craftateam](http://dev.bukkit.org/profiles/Craftateam/)
+German|<a href="http://www.youtube.com/watch?feature=player_embedded&v=W-R8gSXkWOs" target="_blank"><img src="http://img.youtube.com/vi/W-R8gSXkWOs/0.jpg" alt="Minecraft Bukkit Plugin Review Tutorial EchoPet 1.6.4" width="480" height="360" border="10" /></a>|[WideGamingHD](http://www.youtube.com/channel/UCbd04LAbN-LpYK74P6RR8Ig/)|[WideGamingHD](http://dev.bukkit.org/profiles/WideGamingHD/)
+
+W-R8gSXkWOs
 
 ## EchoPet v1.5 And Before
 
