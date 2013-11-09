@@ -1,3 +1,20 @@
+## 2.1.0
+
+**Compatible with 1.6.4**
+
+* Introducing…HUMAN PETS! :D
+* Pathfinding AI improvements
+* Fix generation of default pet name configuration option
+* Fix Snowman Pets making snow tracks
+* Add SQL support for Pet names with apostrophes
+* Improve mob pathfinding (https://github.com/DSH105/EchoPet/pull/72)
+* Check for WorldGuard regions on teleport
+* Use the Curse API for update checking, as per the new DBO Guidelines
+* Prefix is customisable by popular demand
+* Fix a possible NPE when loading pets with no other entities in range
+* Add saving Pets through the API
+* Code reformat and relocation of classes to support future InanimatePet types
+
 ## 2.0.11
 
 **ONLY compatible with CB 1.6.4-R0.1**
