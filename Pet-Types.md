@@ -26,7 +26,7 @@ EnderDragon and Giant pets are only available in 2.0.8 and after.
 |Pet Type|   |Available Data Values|
 |:------:|:-:|:-------------------:|
 |Enderman|![Enderman](http://images.wikia.com/minecraft/images/2/2d/EndermanFace.png)|Screaming|
-|Human|![Human](http://static2.wikia.nocookie.net/__cb20130329025409/minecraft/images/5/51/Head.png)||
+|Human|![Human](http://static2.wikia.nocookie.net/__cb20130329025409/minecraft/images/5/51/Head.png)|Naming this Pet will cause its skin to change|
 |IronGolem|![IronGolem](http://images.wikia.com/minecraft/images/1/13/Vg_face.png)||
 |PigZombie|![PigZombie](http://images.wikia.com/minecraft/images/d/d1/ZombiePigmanFace.png)|Baby, Villager|
 |Snowman|![Snowman](http://images.wikia.com/minecraft/images/5/59/Snowgolemhead.png)||
