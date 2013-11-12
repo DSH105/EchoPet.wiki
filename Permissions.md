@@ -98,6 +98,7 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |Enderman|![Enderman](http://images.wikia.com/minecraft/images/2/2d/EndermanFace.png)|`echopet.pet.type.enderman`|
 |Ghast|![Ghast](http://images.wikia.com/minecraft/images/7/70/GhastFace.png)|`echopet.pet.type.ghast`|
 |Horse||`echopet.pet.type.horse`|
+|Human|![Human](http://static2.wikia.nocookie.net/__cb20130329025409/minecraft/images/5/51/Head.png)|`echopet.pet.type.human`|
 |IronGolem|![IronGolem](http://images.wikia.com/minecraft/images/1/13/Vg_face.png)|`echopet.pet.type.irongolem`|
 |MagmaCube|![MagmaCube](http://images.wikia.com/minecraft/images/0/09/Magma_Cube_Face.png)|`echopet.pet.type.magmacube`|
 |MushroomCow|![MushroomCow](http://images.wikia.com/minecraft/images/3/32/MooshroomFace.png)|`echopet.pet.type.mushroomcow`|
