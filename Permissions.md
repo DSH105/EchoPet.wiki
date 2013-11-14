@@ -120,6 +120,19 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 
 ## Data Type Permissions
 
+### For 2.1.0 And After
+
+Data Type Permissions are in the following format:
+> `echopet.pet.type.<type>.<datatype>`
+
+For example, in order to use the **Power** Data Type for Creepers, the player will need:
+> `echopet.pet.type.creeper.power`
+
+All data type permissions are as they appear in the Config.yml (in lower case).
+For example, to reset a Horse's markings, a player will need:
+> `echopet.pet.type.horse.nomarking`
+
+### For Versions Before 2.1.0
 Data Type Permissions are in the following format:
 > `echopet.pet.data.<datatype>`
 
