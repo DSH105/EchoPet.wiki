@@ -5,7 +5,6 @@
 |Language|Video|Author|BukkitDev Profile|
 |:------:|:---:|:----:|:---------------:|
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=rdzv5mgFI4o" target="_blank"><img src="http://img.youtube.com/vi/rdzv5mgFI4o/0.jpg" alt="Minecraft Bukkit Plugin - EchoPet - Give players pets!" width="480" height="360" border="10" /></a>|[VariationVault](http://www.youtube.com/user/VariationVault)|[IngrownPenguin](http://dev.bukkit.org/profiles/IngrownPenguin/)
-rdzv5mgFI4o
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=qTJSf3OenGk" target="_blank"><img src="http://img.youtube.com/vi/qTJSf3OenGk/0.jpg" alt="Minecraft MiniPets EchoPet" width="480" height="360" border="10" /></a>|[HashtagLag](http://www.youtube.com/user/HashtagLag)|[beyonddead](http://dev.bukkit.org/profiles/beyonddead/)
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=WUq0GacznRY" target="_blank"><img src="http://img.youtube.com/vi/WUq0GacznRY/0.jpg" alt="MineCraft - EchoPets - MAKE ANY MOB YOUR PET!" width="480" height="360" border="10" /></a>|[MineCraftMilk](http://www.youtube.com/user/MineCraftMilk)|[minecraftmilk](http://dev.bukkit.org/profiles/minecraftmilk/)
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=YDqzIpZlLZQ" target="_blank"><img src="http://img.youtube.com/vi/YDqzIpZlLZQ/0.jpg" alt="Bukkit Plugin Tutorials - EchoPet" width="480" height="360" border="10" /></a>|[coolvids566](http://www.youtube.com/user/coolvids566)|[michael566](http://dev.bukkit.org/profiles/michael566/)
