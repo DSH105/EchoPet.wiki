@@ -2,7 +2,7 @@
 
 Entries need to be added into your pom.xml to use EchoPet as a dependency.
 
-```java
+```xml
 <repository>
     <id>hawk-repo</id>
     <url>http://ci.hawkfalcon.com/plugin/repository/everything/</url>
