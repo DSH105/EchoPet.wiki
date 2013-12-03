@@ -1,3 +1,16 @@
+### As A Maven Dependency
+
+Entries need to be added into your pom.xml to use EchoPet as a dependency.
+
+```java
+<repository>
+    <id>hawk-repo</id>
+    <url>http://ci.hawkfalcon.com/plugin/repository/everything/</url>
+</repository>
+
+If you don't use Maven, include it as a dependency in your IDE.
+```
+
 ### Access The API
 
 The EchoPet Developer API can be accessed used the following method.
