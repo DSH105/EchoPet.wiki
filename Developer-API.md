@@ -8,8 +8,9 @@ Entries need to be added into your pom.xml to use EchoPet as a dependency.
     <url>http://ci.hawkfalcon.com/plugin/repository/everything/</url>
 </repository>
 
-If you don't use Maven, include it as a dependency in your IDE.
 ```
+
+If you don't use Maven, include it as a dependency in your IDE.
 
 ### Access The API
 
