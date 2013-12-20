@@ -69,7 +69,7 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |/petadmin default <font color="orange">(player)</font> set <font color="orange">(type)</font>:<font color="green">[data]</font>,<font color="green">[data]</font>;<font color="green">[name]</font> <font color="green">[mount]</font>:<font color="green">[data]</font>,<font color="green">[data]</font>;<font color="green">[name]</font>|`echopet.petadmin.default.set.type.(pet)` for both pet types|Set the default pet for when a certain player logs in|
 |/petadmin default <font color="orange">(player)</font> set current|`echopet.petadmin.default.pet.set.current`|Set the default pet of a player to their current pet|
 |/petadmin default <font color="orange">(player)</font> remove|`echopet.petadmin.default.remove`|Remove a player's default pet|
-|/petadmin select <font color="orange">(player)</font>|echopet.petadmin.select`|Open the Pet Selector GUI menu for another player|
+|/petadmin select <font color="orange">(player)</font>|`echopet.petadmin.select`|Open the Pet Selector GUI menu for another player|
 |/petadmin selector <font color="orange">(player)</font>|`echopet.petadmin.selector`|Give another player the Pet Selector|
 
 ### Group Nodes
@@ -78,7 +78,6 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |:--:|:------:|
 |`echopet.petadmin.*`|All permissions under the `/petadmin` command|
 |`echopet.petadmin.type.*`|All pet type permissions for PetAdmin commands|
-|`echopet.petadmin.data.*`|All data type permissions for PetAdmin commands|
 |`echopet.petadmin.ride.*`|All ride permissions for PetAdmin commands|
 |`echopet.petadmin.hat.*`|All hat permissions for PetAdmin commands|
 |`echopet.petadmin.default.*`|All permissions under `/petadmin default <...>`|
