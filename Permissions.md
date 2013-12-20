@@ -39,7 +39,6 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |:--:|:------:|
 |`echopet.pet.*`|All permissions under the `/pet` command|
 |`echopet.pet.type.*`|All pet type permissions|
-|`echopet.pet.data.*`|All data type permissions|
 |`echopet.pet.ride.*`|All ride permissions|
 |`echopet.pet.hat.*`|All hat permissions|
 |`echopet.pet.default.*`|All permissions under `/pet default <...>`|
@@ -52,7 +51,7 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |Command|Permission|Action|
 |:-----:|:--------:|:----:|
 |/petadmin reload|`echopet.petadmin.reload`|Reload the Configuration File|
-|/petadmin help|`echopet.petadmin.help`|View the PetAdmin Help Menu|
+|/petadmin help|`echopet.petadmin`|View the PetAdmin Help Menu|
 |/petadmin <font color="orange">(player) (type)</font>:<font color="green">[data]</font>;<font color="green">[name]</font> <font color="green">[mount]</font>:<font color="green">[data]</font>;<font color="green">[name]</font>|`echopet.petadmin.type.(type)` for both pet types|Spawn a pet by a player's side|
 |/petadmin remove <font color="orange">(player)</font>|`echopet.petadmin.remove`|Remove a player's pet|
 |/petadmin list|`echopet.petadmin.list`|List the pet types|
