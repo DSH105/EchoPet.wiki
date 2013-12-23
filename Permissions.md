@@ -93,6 +93,7 @@ See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed
 |Chicken|![Chicken](http://images.wikia.com/minecraft/images/5/53/ChickenFace.png)|`echopet.pet.type.chicken`|
 |Cow|![Cow](http://images.wikia.com/minecraft/images/9/93/CowFace.png)|`echopet.pet.type.cow`|
 |Creeper|![Creeper](http://images.wikia.com/minecraft/images/5/5e/CreeperFace.png)|`echopet.pet.type.creeper`|
+|EnderDragon|![EnderDragon](http://images.wikia.com/minecraft/images/4/48/Enderdragon_Face.png)|`echopet.pet.type.enderdragon`
 |Enderman|![Enderman](http://images.wikia.com/minecraft/images/2/2d/EndermanFace.png)|`echopet.pet.type.enderman`|
 |Ghast|![Ghast](http://images.wikia.com/minecraft/images/7/70/GhastFace.png)|`echopet.pet.type.ghast`|
 |Horse||`echopet.pet.type.horse`|
