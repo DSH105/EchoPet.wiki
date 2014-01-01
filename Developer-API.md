@@ -16,6 +16,18 @@ If you don't use Maven, include it as a dependency in your IDE.
 
 The EchoPet Developer API can be accessed used the following method.
 
+### 2.2.2 and after
+
+```java
+import io.github.dsh105.echopet.api.EchoPetAPI
+
+public EchoPetAPI getEchoPetAPI() {
+    return EchoPetAPI.getAPI();
+}
+```
+
+#### 2.2.1 and before
+
 ```java
 import io.github.dsh105.echopet.EchoPet
 import io.github.dsh105.echopet.api.EchoPetAPI
