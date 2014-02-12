@@ -12,7 +12,7 @@ Versions of the plugin are only compatible with certain releases of CraftBukkit,
 |[2.0.11](http://dev.bukkit.org/bukkit-plugins/echopet/files/20-echo-pet-v2-0-11/)|[1.6.4-R0.1](http://dl.bukkit.org/downloads/craftbukkit/view/02351_1.6.4-R0.1/)|October 2, 2013|~~[105](http://echopet.hawkfalcon.com/job/EchoPet/105/)~~ - Broken File|
 |[2.1.0](http://dev.bukkit.org/bukkit-plugins/echopet/files/21-echo-pet-v2-1-0/)|[1.6.4-R2.1](http://dl.bukkit.org/downloads/craftbukkit/view/02389_1.6.4-R2.0/)|November 9, 2013|[143](http://echopet.hawkfalcon.com/job/EchoPet/143/)|
 |[2.2.1](http://dev.bukkit.org/bukkit-plugins/echopet/files/23-echo-pet-v2-2-1/)|[1.7.2-R0.1](http://dl.bukkit.org/downloads/craftbukkit/view/02408_1.7.2-R0.1/)|December 4, 2013|[174](http://ci.hawkfalcon.com/job/EchoPet/174/)|
-|[2.2.2](http://dev.bukkit.org/bukkit-plugins/echopet/files/24-echo-pet-v2-2-2/)|[1.7.2-R0.1](http://dl.bukkit.org/downloads/craftbukkit/view/02408_1.7.2-R0.1/)|December 4, 2013|[227](http://ci.hawkfalcon.com/job/EchoPet/227/)|
+|[2.2.2](http://dev.bukkit.org/bukkit-plugins/echopet/files/24-echo-pet-v2-2-2/)|[1.7.2-R0.1](http://dl.bukkit.org/downloads/craftbukkit/view/02408_1.7.2-R0.1/)|January 1, 2014|[227](http://ci.hawkfalcon.com/job/EchoPet/227/)|
 
 After downloading the correct version, drop the Jar File into the **plugins** folder of your server and start the server. **Three** files will generate in **/plugins/EchoPet**: `config.yml`, `language.yml` and `pets.yml`. The first two are configuration files for the plugin and the third is a storage file for the Pets.
 
