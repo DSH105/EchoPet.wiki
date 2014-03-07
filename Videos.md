@@ -4,7 +4,6 @@
 
 |Language|Video|Author|BukkitDev Profile|
 |:------:|:---:|:----:|:---------------:|
-blc825K9aAo
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v= blc825K9aAo" target="_blank"><img src="http://img.youtube.com/vi/blc825K9aAo/0.jpg" alt="Minecraft Bukkit Plugin - EchoPet - Give players pets!" width="480" height="360" border="10" /></a>|[koz4christ](http://www.youtube.com/user/koz4christ/)|[Koz4christ](http://dev.bukkit.org/profiles/Koz4christ/)
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=rdzv5mgFI4o" target="_blank"><img src="http://img.youtube.com/vi/rdzv5mgFI4o/0.jpg" alt="Minecraft Bukkit Plugin - EchoPet - Give players pets!" width="480" height="360" border="10" /></a>|[VariationVault](http://www.youtube.com/user/VariationVault)|[IngrownPenguin](http://dev.bukkit.org/profiles/IngrownPenguin/)
 English|<a href="http://www.youtube.com/watch?feature=player_embedded&v=qTJSf3OenGk" target="_blank"><img src="http://img.youtube.com/vi/qTJSf3OenGk/0.jpg" alt="Minecraft MiniPets EchoPet" width="480" height="360" border="10" /></a>|[HashtagLag](http://www.youtube.com/user/HashtagLag)|[beyonddead](http://dev.bukkit.org/profiles/beyonddead/)
