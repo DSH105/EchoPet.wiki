@@ -1,14 +1,29 @@
 ### As A Maven Dependency
 
-Entries need to be added into your pom.xml to use EchoPet as a dependency.
+If you're familiar with Maven, you'll be able to automatically download EchoPet as a dependency using the following setup.
 
 ```xml
-<repository>
-    <id>hawk-repo</id>
-    <url>http://ci.hawkfalcon.com/plugin/repository/everything/</url>
-</repository>
-
+<repositories>
+    <repository>
+        <id>hawk-repo</id>
+        <url>http://ci.hawkfalcon.com/plugin/repository/everything/</url>
+    </repository>
+<!-- And so on... -->
+</repositories>
 ```
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>com.dsh105<groupId>
+        <artifactId>EchoPet</artifactId>
+        <version>2.3.3</version>
+    </dependency>
+<!-- And so on... -->
+</dependencies>
+```
+
+Note: Change the version to whatever you require (even if it is a snapshot build! ;D).
 
 If you don't use Maven, include it as a dependency in your IDE.
 
