@@ -133,6 +133,9 @@ All data type permissions are as they appear in the Config.yml (in lower case).
 For example, to reset a Horse's markings, a player will need:
 > `echopet.pet.type.horse.nomarking`
 
+To give access to ALL data types for any pet a player has access to, use:
+> `echopet.pet.data.*`
+
 ### For Versions Before 2.1.0
 Data Type Permissions are in the following format:
 > `echopet.pet.data.<datatype>`
