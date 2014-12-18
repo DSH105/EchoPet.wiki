@@ -1,5 +1,8 @@
 ***
 
+**Note: A *full* list of permissions is available at [here](https://github.com/DSH105/EchoPet/blob/master/src/main/resources/plugin.yml).**
+
+
 Key:
 
 * <font color="orange">(variable)</font> - Required
