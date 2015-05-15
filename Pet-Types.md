@@ -6,6 +6,10 @@ Ghast, Snowman and Horse pets are only available in 2.0.4 and after.
 
 EnderDragon and Giant pets are only available in 2.0.8 and after.
 
+Human pets are no longer available in 2.6.1 and after. 
+
+Rabbit, Endermite and Guardian pets are available in 2.7.0 and after.
+
 **Passive Mobs**
 
 |Pet Type|   |Available Data Values|
@@ -51,4 +55,4 @@ EnderDragon and Giant pets are only available in 2.0.8 and after.
 |Wither|![Wither](http://images.wikia.com/minecraft/images/7/77/Wither_face.png)|Shield|
 |Zombie|![Zombie](http://images.wikia.com/minecraft/images/b/b2/ZombieFace.png)|Baby, Villager|
 
-*** Please note that Horse Variants and Markings are only visible on Horses of NORMAL Type.
+*** Please note that Horse Variants and Markings are only visible on Horses of NORMAL Type. ***
