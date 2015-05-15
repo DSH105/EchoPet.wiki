@@ -6,7 +6,7 @@ Ghast, Snowman and Horse pets are only available in 2.0.4 and after.
 
 EnderDragon and Giant pets are only available in 2.0.8 and after.
 
-Human pets are no longer available in 2.6.1 and after. 
+Human pets are no longer available in 2.6.0 and after. 
 
 Rabbit, Endermite and Guardian pets are available in 2.7.0 and after.
 
