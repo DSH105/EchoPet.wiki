@@ -1,3 +1,5 @@
+***This page is incomplete and out of date.***
+
 ### As A Maven Dependency
 
 If you're familiar with Maven, you'll be able to automatically download EchoPet as a dependency using the following setup.
@@ -5,8 +7,8 @@ If you're familiar with Maven, you'll be able to automatically download EchoPet 
 ```xml
 <repositories>
     <repository>
-        <id>hawk-repo</id>
-        <url>http://ci.hawkfalcon.com/plugin/repository/everything/</url>
+        <id>echopet-repo</id>
+        <url>http://repo.dsh105.com/</url>
     </repository>
 <!-- And so on... -->
 </repositories>
